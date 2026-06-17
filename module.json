@@ -2,7 +2,7 @@
     "id":  "crooked-moon-cajun-vagrant-narrator",
     "title":  "Crooked Moon Cajun Vagrant Narrator",
     "description":  "Original Cajun Vagrant narrator cues for The Crooked Moon, organized for GM soundboard and playlist use. Unofficial fan-made companion material.",
-    "version":  "0.1.1",
+    "version":  "0.1.2",
     "compatibility":  {
                           "minimum":  "11",
                           "verified":  "12"
@@ -26,5 +26,5 @@
                   ],
     "url":  "https://github.com/SevRuin/crooked-moon-cajun-vagrant-narrator",
     "manifest":  "https://raw.githubusercontent.com/SevRuin/crooked-moon-cajun-vagrant-narrator/main/module.json",
-    "download":  "https://raw.githubusercontent.com/SevRuin/crooked-moon-cajun-vagrant-narrator/main/crooked-moon-cajun-vagrant-narrator-0.1.1.zip"
+    "download":  "https://raw.githubusercontent.com/SevRuin/crooked-moon-cajun-vagrant-narrator/main/crooked-moon-cajun-vagrant-narrator-0.1.2.zip"
 }

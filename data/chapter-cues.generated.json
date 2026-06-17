@@ -53,7 +53,7 @@
                          "title":  "First View of the Crooked Moon",
                          "trigger":  "first view of the crooked moon",
                          "intensity":  "medium",
-                         "audio_path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-002.ogg"
+                         "audio_path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-002.mp3"
                      },
                      {
                          "id":  "CM-CJN-003",
