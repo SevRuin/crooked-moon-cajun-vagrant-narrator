@@ -7,7 +7,7 @@
                        {
                            "id":  "CM-CJN-136",
                            "name":  "CM-CJN-136 - The Terms",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-136.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-136.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain offer",
                            "trigger":  "dark bargain presented to player",
@@ -18,7 +18,7 @@
                        {
                            "id":  "CM-CJN-137",
                            "name":  "CM-CJN-137 - The Easiest Road",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-137.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-137.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain offer",
                            "trigger":  "player considering dark bargain",
@@ -29,7 +29,7 @@
                        {
                            "id":  "CM-CJN-138",
                            "name":  "CM-CJN-138 - It Is Done",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-138.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-138.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain accepted",
                            "trigger":  "player accepts dark bargain",
@@ -40,7 +40,7 @@
                        {
                            "id":  "CM-CJN-139",
                            "name":  "CM-CJN-139 - What You Traded",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-139.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-139.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain accepted",
                            "trigger":  "moments after accepting bargain",
@@ -51,7 +51,7 @@
                        {
                            "id":  "CM-CJN-140",
                            "name":  "CM-CJN-140 - The Weight of It",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-140.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-140.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain regret",
                            "trigger":  "player regrets a dark bargain",
@@ -62,7 +62,7 @@
                        {
                            "id":  "CM-CJN-141",
                            "name":  "CM-CJN-141 - The Collection",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-141.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-141.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain regret",
                            "trigger":  "player suffering consequences",
@@ -73,7 +73,7 @@
                        {
                            "id":  "CM-CJN-142",
                            "name":  "CM-CJN-142 - Unmaking a Bargain",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-142.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-142.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain removal",
                            "trigger":  "player attempting to undo dark bargain",
@@ -84,7 +84,7 @@
                        {
                            "id":  "CM-CJN-143",
                            "name":  "CM-CJN-143 - The Price of Freedom",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-143.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-143.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain removal",
                            "trigger":  "ritual to remove dark bargain",
@@ -95,7 +95,7 @@
                        {
                            "id":  "CM-CJN-144",
                            "name":  "CM-CJN-144 - The Smile in the Offer",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-144.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-144.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain offer",
                            "trigger":  "bargain presented by entity",
@@ -106,7 +106,7 @@
                        {
                            "id":  "CM-CJN-145",
                            "name":  "CM-CJN-145 - The Small Changes",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-145.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-145.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain consequences",
                            "trigger":  "dark bargain manifesting effects",
@@ -117,7 +117,7 @@
                        {
                            "id":  "CM-CJN-146",
                            "name":  "CM-CJN-146 - One Moment",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-146.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-146.mp3",
                            "chapter":  "general",
                            "scene":  "dark bargain offer",
                            "trigger":  "hesitation before bargain",
@@ -128,7 +128,7 @@
                        {
                            "id":  "CM-CJN-147",
                            "name":  "CM-CJN-147 - What the Wicker Wants",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-147.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-147.mp3",
                            "chapter":  "general",
                            "scene":  "wicker sacrifice",
                            "trigger":  "wicker sacrifice themes",
@@ -146,7 +146,7 @@
                        {
                            "id":  "CM-CJN-215",
                            "name":  "CM-CJN-215 - The Ghostlight Express",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-215.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-215.mp3",
                            "chapter":  "chapter 10",
                            "scene":  "ghostlight express",
                            "trigger":  "ghostlight express scene",
@@ -157,7 +157,7 @@
                        {
                            "id":  "CM-CJN-216",
                            "name":  "CM-CJN-216 - Wreckage and What\u0027s Left",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-216.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-216.mp3",
                            "chapter":  "chapter 10",
                            "scene":  "ghostlight express",
                            "trigger":  "exploring crash site",
@@ -168,7 +168,7 @@
                        {
                            "id":  "CM-CJN-217",
                            "name":  "CM-CJN-217 - Holy Ground Gone Crooked",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-217.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-217.mp3",
                            "chapter":  "general",
                            "scene":  "monastery entry",
                            "trigger":  "entering monastery or holy place",
@@ -179,7 +179,7 @@
                        {
                            "id":  "CM-CJN-218",
                            "name":  "CM-CJN-218 - The Wrong Prayers",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-218.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-218.mp3",
                            "chapter":  "general",
                            "scene":  "monastery entry",
                            "trigger":  "inside corrupted holy place",
@@ -190,7 +190,7 @@
                        {
                            "id":  "CM-CJN-219",
                            "name":  "CM-CJN-219 - What Answered Back",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-219.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-219.mp3",
                            "chapter":  "general",
                            "scene":  "monastery entry",
                            "trigger":  "holy place deeply corrupted",
@@ -201,7 +201,7 @@
                        {
                            "id":  "CM-CJN-220",
                            "name":  "CM-CJN-220 - The Cemetery at Night",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-220.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-220.mp3",
                            "chapter":  "general",
                            "scene":  "cemetery entry",
                            "trigger":  "entering cemetery at night",
@@ -212,7 +212,7 @@
                        {
                            "id":  "CM-CJN-221",
                            "name":  "CM-CJN-221 - Movement in the Graves",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-221.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-221.mp3",
                            "chapter":  "general",
                            "scene":  "cemetery entry",
                            "trigger":  "something moves in cemetery",
@@ -223,7 +223,7 @@
                        {
                            "id":  "CM-CJN-222",
                            "name":  "CM-CJN-222 - Down Into the Dark",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-222.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-222.mp3",
                            "chapter":  "general",
                            "scene":  "mine entry",
                            "trigger":  "entering mine",
@@ -234,7 +234,7 @@
                        {
                            "id":  "CM-CJN-223",
                            "name":  "CM-CJN-223 - The Sound of the Earth",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-223.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-223.mp3",
                            "chapter":  "general",
                            "scene":  "mine entry",
                            "trigger":  "deep in mine",
@@ -245,7 +245,7 @@
                        {
                            "id":  "CM-CJN-224",
                            "name":  "CM-CJN-224 - The Lights Look Friendly",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-224.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-224.mp3",
                            "chapter":  "general",
                            "scene":  "carnival entry",
                            "trigger":  "entering carnival or faire",
@@ -256,7 +256,7 @@
                        {
                            "id":  "CM-CJN-225",
                            "name":  "CM-CJN-225 - Inside the Circle of Lights",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-225.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-225.mp3",
                            "chapter":  "general",
                            "scene":  "carnival horror",
                            "trigger":  "inside the carnival",
@@ -267,7 +267,7 @@
                        {
                            "id":  "CM-CJN-226",
                            "name":  "CM-CJN-226 - The Wicker Frame",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-226.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-226.mp3",
                            "chapter":  "general",
                            "scene":  "wicker sacrifice",
                            "trigger":  "approaching wicker structure",
@@ -278,7 +278,7 @@
                        {
                            "id":  "CM-CJN-227",
                            "name":  "CM-CJN-227 - What the Wicker Requires",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-227.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-227.mp3",
                            "chapter":  "general",
                            "scene":  "wicker sacrifice",
                            "trigger":  "wicker ritual active",
@@ -289,7 +289,7 @@
                        {
                            "id":  "CM-CJN-228",
                            "name":  "CM-CJN-228 - Past the Point of Easy Return",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-228.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-228.mp3",
                            "chapter":  "general",
                            "scene":  "swamp entry",
                            "trigger":  "deep in swamp",
@@ -300,7 +300,7 @@
                        {
                            "id":  "CM-CJN-229",
                            "name":  "CM-CJN-229 - Inside the Rows",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-229.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-229.mp3",
                            "chapter":  "general",
                            "scene":  "cornfield entry",
                            "trigger":  "inside cornfield",
@@ -311,7 +311,7 @@
                        {
                            "id":  "CM-CJN-230",
                            "name":  "CM-CJN-230 - The Shape Between the Stalks",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-230.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-230.mp3",
                            "chapter":  "general",
                            "scene":  "cornfield",
                            "trigger":  "something in the cornfield",
@@ -322,7 +322,7 @@
                        {
                            "id":  "CM-CJN-231",
                            "name":  "CM-CJN-231 - The Shroud Has a Memory",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-231.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-231.mp3",
                            "chapter":  "general",
                            "scene":  "the shroud",
                            "trigger":  "players moving through shroud",
@@ -333,7 +333,7 @@
                        {
                            "id":  "CM-CJN-232",
                            "name":  "CM-CJN-232 - La Lune Penche",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-232.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-232.mp3",
                            "chapter":  "general",
                            "scene":  "crooked moon omen",
                            "trigger":  "omen of the crooked moon",
@@ -344,7 +344,7 @@
                        {
                            "id":  "CM-CJN-233",
                            "name":  "CM-CJN-233 - What the Moon Decides",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-233.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-233.mp3",
                            "chapter":  "general",
                            "scene":  "crooked moon omen",
                            "trigger":  "moon event approaching",
@@ -355,7 +355,7 @@
                        {
                            "id":  "CM-CJN-234",
                            "name":  "CM-CJN-234 - Don\u0027t Look Too Long",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-234.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-234.mp3",
                            "chapter":  "general",
                            "scene":  "crooked moon omen",
                            "trigger":  "players acknowledge moon",
@@ -373,7 +373,7 @@
                        {
                            "id":  "CM-CJN-040",
                            "name":  "CM-CJN-040 - Initiative Begins",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-040.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-040.mp3",
                            "chapter":  "general",
                            "scene":  "initiative begins",
                            "trigger":  "initiative begins",
@@ -384,7 +384,7 @@
                        {
                            "id":  "CM-CJN-041",
                            "name":  "CM-CJN-041 - First Blood",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-041.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-041.mp3",
                            "chapter":  "general",
                            "scene":  "first blood",
                            "trigger":  "first blood",
@@ -395,7 +395,7 @@
                        {
                            "id":  "CM-CJN-042",
                            "name":  "CM-CJN-042 - Enemy Bloodied",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-042.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-042.mp3",
                            "chapter":  "general",
                            "scene":  "enemy bloodied",
                            "trigger":  "enemy bloodied",
@@ -406,7 +406,7 @@
                        {
                            "id":  "CM-CJN-043",
                            "name":  "CM-CJN-043 - Player Drops",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-043.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-043.mp3",
                            "chapter":  "general",
                            "scene":  "player drops",
                            "trigger":  "player drops",
@@ -417,7 +417,7 @@
                        {
                            "id":  "CM-CJN-044",
                            "name":  "CM-CJN-044 - Victory",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-044.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-044.mp3",
                            "chapter":  "general",
                            "scene":  "victory",
                            "trigger":  "victory",
@@ -428,7 +428,7 @@
                        {
                            "id":  "CM-CJN-176",
                            "name":  "CM-CJN-176 - It Begins",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-176.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-176.mp3",
                            "chapter":  "general",
                            "scene":  "combat start",
                            "trigger":  "combat begins",
@@ -439,7 +439,7 @@
                        {
                            "id":  "CM-CJN-177",
                            "name":  "CM-CJN-177 - The Old Thing Wakes",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-177.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-177.mp3",
                            "chapter":  "general",
                            "scene":  "legendary monster arrival",
                            "trigger":  "legendary monster enters",
@@ -450,7 +450,7 @@
                        {
                            "id":  "CM-CJN-178",
                            "name":  "CM-CJN-178 - Something Ancient",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-178.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-178.mp3",
                            "chapter":  "general",
                            "scene":  "legendary monster arrival",
                            "trigger":  "boss fight begins",
@@ -461,7 +461,7 @@
                        {
                            "id":  "CM-CJN-179",
                            "name":  "CM-CJN-179 - A New Face of the Same Thing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-179.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-179.mp3",
                            "chapter":  "general",
                            "scene":  "boss fight phase change",
                            "trigger":  "boss changes phase",
@@ -472,7 +472,7 @@
                        {
                            "id":  "CM-CJN-180",
                            "name":  "CM-CJN-180 - The Mask Comes Off",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-180.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-180.mp3",
                            "chapter":  "general",
                            "scene":  "boss fight phase change",
                            "trigger":  "second phase reveal",
@@ -483,7 +483,7 @@
                        {
                            "id":  "CM-CJN-181",
                            "name":  "CM-CJN-181 - Still Standing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-181.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-181.mp3",
                            "chapter":  "general",
                            "scene":  "combat ongoing",
                            "trigger":  "difficult combat moment",
@@ -494,7 +494,7 @@
                        {
                            "id":  "CM-CJN-182",
                            "name":  "CM-CJN-182 - The Carnival\u0027s Invitation",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-182.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-182.mp3",
                            "chapter":  "general",
                            "scene":  "carnival horror",
                            "trigger":  "carnival or fool horror encounter",
@@ -505,7 +505,7 @@
                        {
                            "id":  "CM-CJN-183",
                            "name":  "CM-CJN-183 - The Fool\u0027s Road",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-183.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-183.mp3",
                            "chapter":  "general",
                            "scene":  "carnival horror",
                            "trigger":  "carnival encounter deepens",
@@ -516,7 +516,7 @@
                        {
                            "id":  "CM-CJN-184",
                            "name":  "CM-CJN-184 - Winning Costs Something",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-184.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-184.mp3",
                            "chapter":  "general",
                            "scene":  "victory with cost",
                            "trigger":  "win but at a price",
@@ -527,7 +527,7 @@
                        {
                            "id":  "CM-CJN-185",
                            "name":  "CM-CJN-185 - The Quiet After the Loud",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-185.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-185.mp3",
                            "chapter":  "general",
                            "scene":  "combat end",
                            "trigger":  "combat concludes",
@@ -545,7 +545,7 @@
                        {
                            "id":  "CM-CJN-090",
                            "name":  "CM-CJN-090 - Failed Check",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-090.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-090.mp3",
                            "chapter":  "general",
                            "scene":  "failed check",
                            "trigger":  "failed check",
@@ -556,7 +556,7 @@
                        {
                            "id":  "CM-CJN-091",
                            "name":  "CM-CJN-091 - Success With Cost",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-091.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-091.mp3",
                            "chapter":  "general",
                            "scene":  "success with cost",
                            "trigger":  "success with cost",
@@ -567,7 +567,7 @@
                        {
                            "id":  "CM-CJN-092",
                            "name":  "CM-CJN-092 - Bad Bargain",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-092.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-092.mp3",
                            "chapter":  "general",
                            "scene":  "bad bargain",
                            "trigger":  "bad bargain",
@@ -578,7 +578,7 @@
                        {
                            "id":  "CM-CJN-093",
                            "name":  "CM-CJN-093 - Curse Deepens",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-093.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-093.mp3",
                            "chapter":  "general",
                            "scene":  "curse deepens",
                            "trigger":  "curse deepens",
@@ -589,7 +589,7 @@
                        {
                            "id":  "CM-CJN-094",
                            "name":  "CM-CJN-094 - Hope Survives",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-094.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-094.mp3",
                            "chapter":  "general",
                            "scene":  "hope survives",
                            "trigger":  "hope survives",
@@ -607,7 +607,7 @@
                        {
                            "id":  "CM-CJN-166",
                            "name":  "CM-CJN-166 - Something Settled In",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-166.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-166.mp3",
                            "chapter":  "general",
                            "scene":  "chaotic curse",
                            "trigger":  "player receives chaotic curse",
@@ -618,7 +618,7 @@
                        {
                            "id":  "CM-CJN-167",
                            "name":  "CM-CJN-167 - The First Sign",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-167.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-167.mp3",
                            "chapter":  "general",
                            "scene":  "chaotic curse",
                            "trigger":  "curse manifests first time",
@@ -629,7 +629,7 @@
                        {
                            "id":  "CM-CJN-168",
                            "name":  "CM-CJN-168 - It\u0027s Growing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-168.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-168.mp3",
                            "chapter":  "general",
                            "scene":  "curse escalation",
                            "trigger":  "curse getting worse",
@@ -640,7 +640,7 @@
                        {
                            "id":  "CM-CJN-169",
                            "name":  "CM-CJN-169 - Almost Fully Itself",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-169.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-169.mp3",
                            "chapter":  "general",
                            "scene":  "curse escalation",
                            "trigger":  "curse at advanced stage",
@@ -651,7 +651,7 @@
                        {
                            "id":  "CM-CJN-170",
                            "name":  "CM-CJN-170 - What the Curse Wants",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-170.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-170.mp3",
                            "chapter":  "general",
                            "scene":  "chaotic curse",
                            "trigger":  "curse causes strange effect",
@@ -662,7 +662,7 @@
                        {
                            "id":  "CM-CJN-171",
                            "name":  "CM-CJN-171 - Pulling It Out",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-171.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-171.mp3",
                            "chapter":  "general",
                            "scene":  "curse removal",
                            "trigger":  "players attempt to remove curse",
@@ -673,7 +673,7 @@
                        {
                            "id":  "CM-CJN-172",
                            "name":  "CM-CJN-172 - The Weight Lifts",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-172.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-172.mp3",
                            "chapter":  "general",
                            "scene":  "curse removal",
                            "trigger":  "curse successfully removed",
@@ -684,7 +684,7 @@
                        {
                            "id":  "CM-CJN-173",
                            "name":  "CM-CJN-173 - The World Bends With It",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-173.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-173.mp3",
                            "chapter":  "general",
                            "scene":  "chaotic curse",
                            "trigger":  "curse causes environmental effect",
@@ -695,7 +695,7 @@
                        {
                            "id":  "CM-CJN-174",
                            "name":  "CM-CJN-174 - Where It Came From",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-174.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-174.mp3",
                            "chapter":  "general",
                            "scene":  "chaotic curse",
                            "trigger":  "curse origin discovered",
@@ -706,7 +706,7 @@
                        {
                            "id":  "CM-CJN-175",
                            "name":  "CM-CJN-175 - The Crisis Point",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-175.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-175.mp3",
                            "chapter":  "general",
                            "scene":  "curse escalation",
                            "trigger":  "curse at crisis point",
@@ -724,7 +724,7 @@
                        {
                            "id":  "CM-CJN-194",
                            "name":  "CM-CJN-194 - The Edge of the Dark",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-194.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-194.mp3",
                            "chapter":  "general",
                            "scene":  "near death",
                            "trigger":  "player near death experience",
@@ -735,7 +735,7 @@
                        {
                            "id":  "CM-CJN-195",
                            "name":  "CM-CJN-195 - Not Yet",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-195.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-195.mp3",
                            "chapter":  "general",
                            "scene":  "near death",
                            "trigger":  "player falls unconscious in combat",
@@ -746,7 +746,7 @@
                        {
                            "id":  "CM-CJN-196",
                            "name":  "CM-CJN-196 - The Thread Goes Still",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-196.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-196.mp3",
                            "chapter":  "general",
                            "scene":  "player death",
                            "trigger":  "player character dies",
@@ -757,7 +757,7 @@
                        {
                            "id":  "CM-CJN-197",
                            "name":  "CM-CJN-197 - A Name in the Hollow",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-197.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-197.mp3",
                            "chapter":  "general",
                            "scene":  "player death",
                            "trigger":  "death of player character",
@@ -768,7 +768,7 @@
                        {
                            "id":  "CM-CJN-198",
                            "name":  "CM-CJN-198 - The Cost of the Story",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-198.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-198.mp3",
                            "chapter":  "general",
                            "scene":  "npc death",
                            "trigger":  "significant NPC death",
@@ -779,7 +779,7 @@
                        {
                            "id":  "CM-CJN-199",
                            "name":  "CM-CJN-199 - Alive and Knowing It",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-199.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-199.mp3",
                            "chapter":  "general",
                            "scene":  "near death",
                            "trigger":  "player survives barely",
@@ -790,7 +790,7 @@
                        {
                            "id":  "CM-CJN-200",
                            "name":  "CM-CJN-200 - What They Left Behind",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-200.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-200.mp3",
                            "chapter":  "general",
                            "scene":  "player death",
                            "trigger":  "aftermath of player death",
@@ -801,7 +801,7 @@
                        {
                            "id":  "CM-CJN-201",
                            "name":  "CM-CJN-201 - Come Back to Yourself",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-201.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-201.mp3",
                            "chapter":  "general",
                            "scene":  "near death",
                            "trigger":  "player recovers from near death",
@@ -819,7 +819,7 @@
                        {
                            "id":  "CM-CJN-060",
                            "name":  "CM-CJN-060 - Dream Begins",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-060.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-060.mp3",
                            "chapter":  "general",
                            "scene":  "dream begins",
                            "trigger":  "dream begins",
@@ -830,7 +830,7 @@
                        {
                            "id":  "CM-CJN-061",
                            "name":  "CM-CJN-061 - Familiar Voice",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-061.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-061.mp3",
                            "chapter":  "general",
                            "scene":  "familiar voice",
                            "trigger":  "familiar voice",
@@ -841,7 +841,7 @@
                        {
                            "id":  "CM-CJN-062",
                            "name":  "CM-CJN-062 - Mirror Dream",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-062.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-062.mp3",
                            "chapter":  "general",
                            "scene":  "mirror dream",
                            "trigger":  "mirror dream",
@@ -852,7 +852,7 @@
                        {
                            "id":  "CM-CJN-063",
                            "name":  "CM-CJN-063 - Waking From Nightmare",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-063.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-063.mp3",
                            "chapter":  "general",
                            "scene":  "waking from nightmare",
                            "trigger":  "waking from nightmare",
@@ -863,7 +863,7 @@
                        {
                            "id":  "CM-CJN-064",
                            "name":  "CM-CJN-064 - Lingering Mark",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-064.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-064.mp3",
                            "chapter":  "general",
                            "scene":  "lingering mark",
                            "trigger":  "lingering mark",
@@ -874,7 +874,7 @@
                        {
                            "id":  "CM-CJN-186",
                            "name":  "CM-CJN-186 - What Found You in Sleep",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-186.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-186.mp3",
                            "chapter":  "general",
                            "scene":  "bad dream",
                            "trigger":  "player experiences bad dream",
@@ -885,7 +885,7 @@
                        {
                            "id":  "CM-CJN-187",
                            "name":  "CM-CJN-187 - The Message in the Wrong Language",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-187.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-187.mp3",
                            "chapter":  "general",
                            "scene":  "bad dream",
                            "trigger":  "disturbing dream content",
@@ -896,7 +896,7 @@
                        {
                            "id":  "CM-CJN-188",
                            "name":  "CM-CJN-188 - The Night Watch",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-188.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-188.mp3",
                            "chapter":  "general",
                            "scene":  "camp watch",
                            "trigger":  "players keeping watch at camp",
@@ -907,7 +907,7 @@
                        {
                            "id":  "CM-CJN-189",
                            "name":  "CM-CJN-189 - What Walks at Three",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-189.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-189.mp3",
                            "chapter":  "general",
                            "scene":  "camp watch",
                            "trigger":  "watch during dangerous night",
@@ -918,7 +918,7 @@
                        {
                            "id":  "CM-CJN-190",
                            "name":  "CM-CJN-190 - The Same Dream Again",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-190.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-190.mp3",
                            "chapter":  "general",
                            "scene":  "bad dream",
                            "trigger":  "recurring dream",
@@ -929,7 +929,7 @@
                        {
                            "id":  "CM-CJN-191",
                            "name":  "CM-CJN-191 - A Dream That Matters",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-191.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-191.mp3",
                            "chapter":  "general",
                            "scene":  "bad dream",
                            "trigger":  "dream with prophetic content",
@@ -940,7 +940,7 @@
                        {
                            "id":  "CM-CJN-192",
                            "name":  "CM-CJN-192 - Something in the Tree Line",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-192.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-192.mp3",
                            "chapter":  "general",
                            "scene":  "camp watch",
                            "trigger":  "something heard on watch",
@@ -951,7 +951,7 @@
                        {
                            "id":  "CM-CJN-193",
                            "name":  "CM-CJN-193 - Not All the Way Back",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-193.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-193.mp3",
                            "chapter":  "general",
                            "scene":  "bad dream",
                            "trigger":  "player wakes badly from dream",
@@ -969,7 +969,7 @@
                        {
                            "id":  "CM-CJN-100",
                            "name":  "CM-CJN-100 - Cliffhanger",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-100.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-100.mp3",
                            "chapter":  "general",
                            "scene":  "cliffhanger",
                            "trigger":  "cliffhanger",
@@ -980,7 +980,7 @@
                        {
                            "id":  "CM-CJN-101",
                            "name":  "CM-CJN-101 - Quiet Ending",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-101.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-101.mp3",
                            "chapter":  "general",
                            "scene":  "quiet ending",
                            "trigger":  "quiet ending",
@@ -991,7 +991,7 @@
                        {
                            "id":  "CM-CJN-102",
                            "name":  "CM-CJN-102 - Victory Ending",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-102.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-102.mp3",
                            "chapter":  "general",
                            "scene":  "victory ending",
                            "trigger":  "victory ending",
@@ -1002,7 +1002,7 @@
                        {
                            "id":  "CM-CJN-103",
                            "name":  "CM-CJN-103 - Doom Ending",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-103.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-103.mp3",
                            "chapter":  "general",
                            "scene":  "doom ending",
                            "trigger":  "doom ending",
@@ -1013,7 +1013,7 @@
                        {
                            "id":  "CM-CJN-243",
                            "name":  "CM-CJN-243 - The Last Fork in the Road",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-243.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-243.mp3",
                            "chapter":  "general",
                            "scene":  "final choice",
                            "trigger":  "players face final choice",
@@ -1024,7 +1024,7 @@
                        {
                            "id":  "CM-CJN-244",
                            "name":  "CM-CJN-244 - What You Choose",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-244.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-244.mp3",
                            "chapter":  "general",
                            "scene":  "final choice",
                            "trigger":  "moment of final decision",
@@ -1035,7 +1035,7 @@
                        {
                            "id":  "CM-CJN-245",
                            "name":  "CM-CJN-245 - After All of It",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-245.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-245.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "campaign epilogue",
@@ -1046,7 +1046,7 @@
                        {
                            "id":  "CM-CJN-246",
                            "name":  "CM-CJN-246 - The Vagrant Says Goodbye",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-246.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-246.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "ending narration",
@@ -1057,7 +1057,7 @@
                        {
                            "id":  "CM-CJN-247",
                            "name":  "CM-CJN-247 - The Price of the Ending",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-247.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-247.mp3",
                            "chapter":  "general",
                            "scene":  "victory with cost",
                            "trigger":  "players win but at great cost",
@@ -1068,7 +1068,7 @@
                        {
                            "id":  "CM-CJN-248",
                            "name":  "CM-CJN-248 - What\u0027s Missing Now",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-248.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-248.mp3",
                            "chapter":  "general",
                            "scene":  "victory with cost",
                            "trigger":  "cost of final victory",
@@ -1079,7 +1079,7 @@
                        {
                            "id":  "CM-CJN-249",
                            "name":  "CM-CJN-249 - Druskenvald After You",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-249.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-249.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "world after campaign",
@@ -1090,7 +1090,7 @@
                        {
                            "id":  "CM-CJN-250",
                            "name":  "CM-CJN-250 - What You Left in the Soil",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-250.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-250.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "players\u0027 legacy in setting",
@@ -1101,7 +1101,7 @@
                        {
                            "id":  "CM-CJN-251",
                            "name":  "CM-CJN-251 - The Willing Thing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-251.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-251.mp3",
                            "chapter":  "general",
                            "scene":  "final choice",
                            "trigger":  "players accept sacrifice",
@@ -1112,7 +1112,7 @@
                        {
                            "id":  "CM-CJN-252",
                            "name":  "CM-CJN-252 - Fais Do-Do",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-252.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-252.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "campaign concludes",
@@ -1123,7 +1123,7 @@
                        {
                            "id":  "CM-CJN-253",
                            "name":  "CM-CJN-253 - The Road Goes Quiet",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-253.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-253.mp3",
                            "chapter":  "general",
                            "scene":  "epilogue",
                            "trigger":  "final line of campaign",
@@ -1141,7 +1141,7 @@
                        {
                            "id":  "CM-CJN-156",
                            "name":  "CM-CJN-156 - The Thread You Carry",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-156.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-156.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "fateweaving introduced",
@@ -1152,7 +1152,7 @@
                        {
                            "id":  "CM-CJN-157",
                            "name":  "CM-CJN-157 - Something Pulls",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-157.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-157.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "thread of fate activating",
@@ -1163,7 +1163,7 @@
                        {
                            "id":  "CM-CJN-158",
                            "name":  "CM-CJN-158 - Weaving the Moment",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-158.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-158.mp3",
                            "chapter":  "general",
                            "scene":  "fateweaving",
                            "trigger":  "player uses fateweaving ability",
@@ -1174,7 +1174,7 @@
                        {
                            "id":  "CM-CJN-159",
                            "name":  "CM-CJN-159 - What the Thread Connects",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-159.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-159.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "thread of fate revealed",
@@ -1185,7 +1185,7 @@
                        {
                            "id":  "CM-CJN-160",
                            "name":  "CM-CJN-160 - The Price of the Weave",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-160.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-160.mp3",
                            "chapter":  "general",
                            "scene":  "fateweaving",
                            "trigger":  "fateweaving costs player something",
@@ -1196,7 +1196,7 @@
                        {
                            "id":  "CM-CJN-161",
                            "name":  "CM-CJN-161 - The Threads Converge",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-161.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-161.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "multiple threads converging",
@@ -1207,7 +1207,7 @@
                        {
                            "id":  "CM-CJN-162",
                            "name":  "CM-CJN-162 - You Changed Something",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-162.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-162.mp3",
                            "chapter":  "general",
                            "scene":  "fateweaving",
                            "trigger":  "player alters fate",
@@ -1218,7 +1218,7 @@
                        {
                            "id":  "CM-CJN-163",
                            "name":  "CM-CJN-163 - The Thread Goes Dark",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-163.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-163.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "thread of fate under threat",
@@ -1229,7 +1229,7 @@
                        {
                            "id":  "CM-CJN-164",
                            "name":  "CM-CJN-164 - The Thread Goes Slack",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-164.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-164.mp3",
                            "chapter":  "general",
                            "scene":  "thread of fate",
                            "trigger":  "thread of fate fulfilled",
@@ -1240,7 +1240,7 @@
                        {
                            "id":  "CM-CJN-165",
                            "name":  "CM-CJN-165 - The Heirloom Remembers",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-165.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-165.mp3",
                            "chapter":  "general",
                            "scene":  "fateweaving",
                            "trigger":  "heirloom item activating",
@@ -1258,7 +1258,7 @@
                        {
                            "id":  "CM-CJN-080",
                            "name":  "CM-CJN-080 - Something Large",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-080.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-080.mp3",
                            "chapter":  "general",
                            "scene":  "something large",
                            "trigger":  "something large",
@@ -1269,7 +1269,7 @@
                        {
                            "id":  "CM-CJN-081",
                            "name":  "CM-CJN-081 - Something Clever",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-081.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-081.mp3",
                            "chapter":  "general",
                            "scene":  "something clever",
                            "trigger":  "something clever",
@@ -1280,7 +1280,7 @@
                        {
                            "id":  "CM-CJN-082",
                            "name":  "CM-CJN-082 - Something Hungry",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-082.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-082.mp3",
                            "chapter":  "general",
                            "scene":  "something hungry",
                            "trigger":  "something hungry",
@@ -1291,7 +1291,7 @@
                        {
                            "id":  "CM-CJN-083",
                            "name":  "CM-CJN-083 - Something Ancient",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-083.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-083.mp3",
                            "chapter":  "general",
                            "scene":  "something ancient",
                            "trigger":  "something ancient",
@@ -1302,7 +1302,7 @@
                        {
                            "id":  "CM-CJN-084",
                            "name":  "CM-CJN-084 - Something Wearing a Face",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-084.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-084.mp3",
                            "chapter":  "general",
                            "scene":  "something wearing a face",
                            "trigger":  "something wearing a face",
@@ -1313,7 +1313,7 @@
                        {
                            "id":  "CM-CJN-202",
                            "name":  "CM-CJN-202 - A Presence in the Room",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-202.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-202.mp3",
                            "chapter":  "general",
                            "scene":  "monster arrival",
                            "trigger":  "monster enters scene",
@@ -1324,7 +1324,7 @@
                        {
                            "id":  "CM-CJN-203",
                            "name":  "CM-CJN-203 - The Loup-Garou Problem",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-203.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-203.mp3",
                            "chapter":  "general",
                            "scene":  "monster arrival",
                            "trigger":  "loup-garou or shapeshifter",
@@ -1335,7 +1335,7 @@
                        {
                            "id":  "CM-CJN-204",
                            "name":  "CM-CJN-204 - The Haint on the Road",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-204.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-204.mp3",
                            "chapter":  "general",
                            "scene":  "monster arrival",
                            "trigger":  "haint encounter",
@@ -1346,7 +1346,7 @@
                        {
                            "id":  "CM-CJN-205",
                            "name":  "CM-CJN-205 - Being Followed",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-205.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-205.mp3",
                            "chapter":  "general",
                            "scene":  "monster pursuit",
                            "trigger":  "players being hunted",
@@ -1357,7 +1357,7 @@
                        {
                            "id":  "CM-CJN-206",
                            "name":  "CM-CJN-206 - What the Town Didn\u0027t Say",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-206.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-206.mp3",
                            "chapter":  "general",
                            "scene":  "legendary monster",
                            "trigger":  "legendary monster presence established",
@@ -1368,7 +1368,7 @@
                        {
                            "id":  "CM-CJN-207",
                            "name":  "CM-CJN-207 - Something From the Shroud",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-207.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-207.mp3",
                            "chapter":  "general",
                            "scene":  "monster arrival",
                            "trigger":  "creature of the shroud",
@@ -1379,7 +1379,7 @@
                        {
                            "id":  "CM-CJN-208",
                            "name":  "CM-CJN-208 - It\u0027s Watching First",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-208.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-208.mp3",
                            "chapter":  "general",
                            "scene":  "monster arrival",
                            "trigger":  "monster observing players",
@@ -1390,7 +1390,7 @@
                        {
                            "id":  "CM-CJN-209",
                            "name":  "CM-CJN-209 - What the Wicker Built",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-209.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-209.mp3",
                            "chapter":  "general",
                            "scene":  "wicker sacrifice",
                            "trigger":  "wicker guardian or construct",
@@ -1408,7 +1408,7 @@
                        {
                            "id":  "CM-CJN-050",
                            "name":  "CM-CJN-050 - Moon Watches",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-050.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-050.mp3",
                            "chapter":  "general",
                            "scene":  "moon watches",
                            "trigger":  "moon watches",
@@ -1419,7 +1419,7 @@
                        {
                            "id":  "CM-CJN-051",
                            "name":  "CM-CJN-051 - Moon Whispers",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-051.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-051.mp3",
                            "chapter":  "general",
                            "scene":  "moon whispers",
                            "trigger":  "moon whispers",
@@ -1430,7 +1430,7 @@
                        {
                            "id":  "CM-CJN-052",
                            "name":  "CM-CJN-052 - Moon Bargain",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-052.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-052.mp3",
                            "chapter":  "general",
                            "scene":  "moon bargain",
                            "trigger":  "moon bargain",
@@ -1441,7 +1441,7 @@
                        {
                            "id":  "CM-CJN-053",
                            "name":  "CM-CJN-053 - Moon Hunger",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-053.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-053.mp3",
                            "chapter":  "general",
                            "scene":  "moon hunger",
                            "trigger":  "moon hunger",
@@ -1452,7 +1452,7 @@
                        {
                            "id":  "CM-CJN-054",
                            "name":  "CM-CJN-054 - Moon Omen",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-054.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-054.mp3",
                            "chapter":  "general",
                            "scene":  "moon omen",
                            "trigger":  "moon omen",
@@ -1470,7 +1470,7 @@
                        {
                            "id":  "CM-CJN-235",
                            "name":  "CM-CJN-235 - The Moon Is Falling",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-235.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-235.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "moonfall approaching",
@@ -1481,7 +1481,7 @@
                        {
                            "id":  "CM-CJN-236",
                            "name":  "CM-CJN-236 - The Weight of It Coming",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-236.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-236.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "endgame doom building",
@@ -1492,7 +1492,7 @@
                        {
                            "id":  "CM-CJN-237",
                            "name":  "CM-CJN-237 - Everything Was Leading Here",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-237.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-237.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "endgame approaching",
@@ -1503,7 +1503,7 @@
                        {
                            "id":  "CM-CJN-238",
                            "name":  "CM-CJN-238 - The Countdown",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-238.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-238.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "moonfall sequence",
@@ -1514,7 +1514,7 @@
                        {
                            "id":  "CM-CJN-239",
                            "name":  "CM-CJN-239 - The Last Night",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-239.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-239.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "players face endgame",
@@ -1525,7 +1525,7 @@
                        {
                            "id":  "CM-CJN-240",
                            "name":  "CM-CJN-240 - Still Breathing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-240.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-240.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "players survive first moonfall moment",
@@ -1536,7 +1536,7 @@
                        {
                            "id":  "CM-CJN-241",
                            "name":  "CM-CJN-241 - The Moon at the Horizon",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-241.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-241.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "moonfall climax",
@@ -1547,7 +1547,7 @@
                        {
                            "id":  "CM-CJN-242",
                            "name":  "CM-CJN-242 - Pushing Back at the Sky",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-242.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-242.mp3",
                            "chapter":  "general",
                            "scene":  "moonfall",
                            "trigger":  "players push back against moonfall",
@@ -1565,7 +1565,7 @@
                        {
                            "id":  "CM-CJN-070",
                            "name":  "CM-CJN-070 - Helpful Local",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-070.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-070.mp3",
                            "chapter":  "general",
                            "scene":  "helpful local",
                            "trigger":  "helpful local",
@@ -1576,7 +1576,7 @@
                        {
                            "id":  "CM-CJN-071",
                            "name":  "CM-CJN-071 - Secret Keeper",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-071.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-071.mp3",
                            "chapter":  "general",
                            "scene":  "secret keeper",
                            "trigger":  "secret keeper",
@@ -1587,7 +1587,7 @@
                        {
                            "id":  "CM-CJN-072",
                            "name":  "CM-CJN-072 - Old Witness",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-072.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-072.mp3",
                            "chapter":  "general",
                            "scene":  "old witness",
                            "trigger":  "old witness",
@@ -1598,7 +1598,7 @@
                        {
                            "id":  "CM-CJN-073",
                            "name":  "CM-CJN-073 - Child Witness",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-073.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-073.mp3",
                            "chapter":  "general",
                            "scene":  "child witness",
                            "trigger":  "child witness",
@@ -1638,7 +1638,7 @@
                        {
                            "id":  "CM-CJN-003",
                            "name":  "CM-CJN-003 - Session Start Recap",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-003.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-003.mp3",
                            "chapter":  "general",
                            "scene":  "session start recap",
                            "trigger":  "session start recap",
@@ -1649,7 +1649,7 @@
                        {
                            "id":  "CM-CJN-104",
                            "name":  "CM-CJN-104 - First Step Into the Dark",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-104.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-104.mp3",
                            "chapter":  "general",
                            "scene":  "campaign opening",
                            "trigger":  "campaign start",
@@ -1660,7 +1660,7 @@
                        {
                            "id":  "CM-CJN-105",
                            "name":  "CM-CJN-105 - The Vagrant Speaks First",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-105.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-105.mp3",
                            "chapter":  "general",
                            "scene":  "campaign opening",
                            "trigger":  "campaign start",
@@ -1671,7 +1671,7 @@
                        {
                            "id":  "CM-CJN-106",
                            "name":  "CM-CJN-106 - What Came Before",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-106.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-106.mp3",
                            "chapter":  "general",
                            "scene":  "session recap",
                            "trigger":  "session start",
@@ -1682,7 +1682,7 @@
                        {
                            "id":  "CM-CJN-107",
                            "name":  "CM-CJN-107 - The Vagrant Remembers",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-107.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-107.mp3",
                            "chapter":  "general",
                            "scene":  "session recap",
                            "trigger":  "session start",
@@ -1693,7 +1693,7 @@
                        {
                            "id":  "CM-CJN-108",
                            "name":  "CM-CJN-108 - Still Standing",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-108.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-108.mp3",
                            "chapter":  "general",
                            "scene":  "session recap",
                            "trigger":  "session start",
@@ -1704,7 +1704,7 @@
                        {
                            "id":  "CM-CJN-109",
                            "name":  "CM-CJN-109 - La Lune Above You",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-109.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-109.mp3",
                            "chapter":  "general",
                            "scene":  "campaign opening",
                            "trigger":  "campaign start",
@@ -1715,7 +1715,7 @@
                        {
                            "id":  "CM-CJN-110",
                            "name":  "CM-CJN-110 - The Vagrant\u0027s Welcome",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-110.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-110.mp3",
                            "chapter":  "general",
                            "scene":  "campaign opening",
                            "trigger":  "first scene",
@@ -1726,7 +1726,7 @@
                        {
                            "id":  "CM-CJN-111",
                            "name":  "CM-CJN-111 - Nothing Was Simple",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-111.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-111.mp3",
                            "chapter":  "general",
                            "scene":  "session recap",
                            "trigger":  "session start",
@@ -1737,7 +1737,7 @@
                        {
                            "id":  "CM-CJN-112",
                            "name":  "CM-CJN-112 - End of the Line",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-112.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-112.mp3",
                            "chapter":  "chapter 10",
                            "scene":  "ghostlight express",
                            "trigger":  "train crash aftermath",
@@ -1748,7 +1748,7 @@
                        {
                            "id":  "CM-CJN-113",
                            "name":  "CM-CJN-113 - Smoke on the Rails",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-113.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-113.mp3",
                            "chapter":  "chapter 10",
                            "scene":  "ghostlight express",
                            "trigger":  "arriving in wickermoor",
@@ -1766,7 +1766,7 @@
                        {
                            "id":  "CM-CJN-030",
                            "name":  "CM-CJN-030 - Making Camp",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-030.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-030.mp3",
                            "chapter":  "general",
                            "scene":  "making camp",
                            "trigger":  "making camp",
@@ -1777,7 +1777,7 @@
                        {
                            "id":  "CM-CJN-031",
                            "name":  "CM-CJN-031 - Uneasy Sleep",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-031.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-031.mp3",
                            "chapter":  "general",
                            "scene":  "uneasy sleep",
                            "trigger":  "uneasy sleep",
@@ -1788,7 +1788,7 @@
                        {
                            "id":  "CM-CJN-032",
                            "name":  "CM-CJN-032 - Watch Shift",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-032.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-032.mp3",
                            "chapter":  "general",
                            "scene":  "watch shift",
                            "trigger":  "watch shift",
@@ -1799,7 +1799,7 @@
                        {
                            "id":  "CM-CJN-033",
                            "name":  "CM-CJN-033 - Dawn",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-033.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-033.mp3",
                            "chapter":  "general",
                            "scene":  "dawn",
                            "trigger":  "dawn",
@@ -1817,7 +1817,7 @@
                        {
                            "id":  "CM-CJN-148",
                            "name":  "CM-CJN-148 - Cards on the Table",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-148.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-148.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "fated tarot reading begins",
@@ -1828,7 +1828,7 @@
                        {
                            "id":  "CM-CJN-149",
                            "name":  "CM-CJN-149 - What the Card Says",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-149.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-149.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "card drawn for player",
@@ -1839,7 +1839,7 @@
                        {
                            "id":  "CM-CJN-150",
                            "name":  "CM-CJN-150 - This Card in Particular",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-150.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-150.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "significant card revealed",
@@ -1850,7 +1850,7 @@
                        {
                            "id":  "CM-CJN-151",
                            "name":  "CM-CJN-151 - The Reading Is Done",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-151.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-151.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "reading complete",
@@ -1861,7 +1861,7 @@
                        {
                            "id":  "CM-CJN-152",
                            "name":  "CM-CJN-152 - Upside Down",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-152.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-152.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "reversed card drawn",
@@ -1872,7 +1872,7 @@
                        {
                            "id":  "CM-CJN-153",
                            "name":  "CM-CJN-153 - That Card",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-153.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-153.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "death card equivalent",
@@ -1883,7 +1883,7 @@
                        {
                            "id":  "CM-CJN-154",
                            "name":  "CM-CJN-154 - The Card Comes Due",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-154.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-154.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "tarot card activates in play",
@@ -1894,7 +1894,7 @@
                        {
                            "id":  "CM-CJN-155",
                            "name":  "CM-CJN-155 - A Kind Card",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-155.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-155.mp3",
                            "chapter":  "general",
                            "scene":  "tarot reading",
                            "trigger":  "player draws fortunate card",
@@ -1912,7 +1912,7 @@
                        {
                            "id":  "CM-CJN-010",
                            "name":  "CM-CJN-010 - Entering a Village",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-010.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-010.mp3",
                            "chapter":  "general",
                            "scene":  "entering a village",
                            "trigger":  "entering a village",
@@ -1923,7 +1923,7 @@
                        {
                            "id":  "CM-CJN-011",
                            "name":  "CM-CJN-011 - Entering the Woods",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-011.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-011.mp3",
                            "chapter":  "general",
                            "scene":  "entering the woods",
                            "trigger":  "entering the woods",
@@ -1934,7 +1934,7 @@
                        {
                            "id":  "CM-CJN-012",
                            "name":  "CM-CJN-012 - Entering a Ruin",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-012.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-012.mp3",
                            "chapter":  "general",
                            "scene":  "entering a ruin",
                            "trigger":  "entering a ruin",
@@ -1945,7 +1945,7 @@
                        {
                            "id":  "CM-CJN-013",
                            "name":  "CM-CJN-013 - Crossing Water",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-013.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-013.mp3",
                            "chapter":  "general",
                            "scene":  "crossing water",
                            "trigger":  "crossing water",
@@ -1956,7 +1956,7 @@
                        {
                            "id":  "CM-CJN-014",
                            "name":  "CM-CJN-014 - Descending Underground",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-014.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-014.mp3",
                            "chapter":  "general",
                            "scene":  "descending underground",
                            "trigger":  "descending underground",
@@ -1974,7 +1974,7 @@
                        {
                            "id":  "CM-CJN-020",
                            "name":  "CM-CJN-020 - Fog Rolls In",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-020.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-020.mp3",
                            "chapter":  "general",
                            "scene":  "fog rolls in",
                            "trigger":  "fog rolls in",
@@ -1985,7 +1985,7 @@
                        {
                            "id":  "CM-CJN-021",
                            "name":  "CM-CJN-021 - Bad Omen",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-021.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-021.mp3",
                            "chapter":  "general",
                            "scene":  "bad omen",
                            "trigger":  "bad omen",
@@ -1996,7 +1996,7 @@
                        {
                            "id":  "CM-CJN-022",
                            "name":  "CM-CJN-022 - Distant Cry",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-022.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-022.mp3",
                            "chapter":  "general",
                            "scene":  "distant cry",
                            "trigger":  "distant cry",
@@ -2007,7 +2007,7 @@
                        {
                            "id":  "CM-CJN-023",
                            "name":  "CM-CJN-023 - False Safety",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-023.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-023.mp3",
                            "chapter":  "general",
                            "scene":  "false safety",
                            "trigger":  "false safety",
@@ -2018,7 +2018,7 @@
                        {
                            "id":  "CM-CJN-024",
                            "name":  "CM-CJN-024 - The Road Changes",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-024.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-024.mp3",
                            "chapter":  "general",
                            "scene":  "the road changes",
                            "trigger":  "the road changes",
@@ -2029,7 +2029,7 @@
                        {
                            "id":  "CM-CJN-114",
                            "name":  "CM-CJN-114 - Narrow Roads",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-114.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-114.mp3",
                            "chapter":  "general",
                            "scene":  "road travel",
                            "trigger":  "players moving between locations",
@@ -2040,7 +2040,7 @@
                        {
                            "id":  "CM-CJN-115",
                            "name":  "CM-CJN-115 - Night Walking",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-115.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-115.mp3",
                            "chapter":  "general",
                            "scene":  "road travel",
                            "trigger":  "players traveling at night",
@@ -2051,7 +2051,7 @@
                        {
                            "id":  "CM-CJN-116",
                            "name":  "CM-CJN-116 - Into the Wetlands",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-116.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-116.mp3",
                            "chapter":  "general",
                            "scene":  "swamp entry",
                            "trigger":  "entering swamp terrain",
@@ -2062,7 +2062,7 @@
                        {
                            "id":  "CM-CJN-117",
                            "name":  "CM-CJN-117 - What Lives Below",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-117.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-117.mp3",
                            "chapter":  "general",
                            "scene":  "swamp entry",
                            "trigger":  "deeper into swamp",
@@ -2073,7 +2073,7 @@
                        {
                            "id":  "CM-CJN-118",
                            "name":  "CM-CJN-118 - Rows That Watch",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-118.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-118.mp3",
                            "chapter":  "general",
                            "scene":  "cornfield entry",
                            "trigger":  "entering cornfield or harvest field",
@@ -2084,7 +2084,7 @@
                        {
                            "id":  "CM-CJN-119",
                            "name":  "CM-CJN-119 - The Harvest Remembers",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-119.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-119.mp3",
                            "chapter":  "general",
                            "scene":  "cornfield entry",
                            "trigger":  "moving through harvest field",
@@ -2095,7 +2095,7 @@
                        {
                            "id":  "CM-CJN-120",
                            "name":  "CM-CJN-120 - The Earth Takes You In",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-120.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-120.mp3",
                            "chapter":  "general",
                            "scene":  "mine entry",
                            "trigger":  "entering mine or underground",
@@ -2106,7 +2106,7 @@
                        {
                            "id":  "CM-CJN-121",
                            "name":  "CM-CJN-121 - No Sun Down Here",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-121.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-121.mp3",
                            "chapter":  "general",
                            "scene":  "mine entry",
                            "trigger":  "deep underground",
@@ -2117,7 +2117,7 @@
                        {
                            "id":  "CM-CJN-122",
                            "name":  "CM-CJN-122 - The Fork",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-122.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-122.mp3",
                            "chapter":  "general",
                            "scene":  "road travel",
                            "trigger":  "players encounter fork in road",
@@ -2128,7 +2128,7 @@
                        {
                            "id":  "CM-CJN-123",
                            "name":  "CM-CJN-123 - The Trail Says Something",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-123.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-123.mp3",
                            "chapter":  "general",
                            "scene":  "road travel",
                            "trigger":  "player tracking or following trail",
@@ -2146,7 +2146,7 @@
                        {
                            "id":  "CM-CJN-210",
                            "name":  "CM-CJN-210 - What It Cost Someone",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-210.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-210.mp3",
                            "chapter":  "general",
                            "scene":  "item discovery",
                            "trigger":  "players find significant item",
@@ -2157,7 +2157,7 @@
                        {
                            "id":  "CM-CJN-211",
                            "name":  "CM-CJN-211 - It Has a History",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-211.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-211.mp3",
                            "chapter":  "general",
                            "scene":  "heirloom discovery",
                            "trigger":  "players find heirloom item",
@@ -2168,7 +2168,7 @@
                        {
                            "id":  "CM-CJN-212",
                            "name":  "CM-CJN-212 - A Gift With Conditions",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-212.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-212.mp3",
                            "chapter":  "general",
                            "scene":  "item discovery",
                            "trigger":  "cursed or strange item found",
@@ -2179,7 +2179,7 @@
                        {
                            "id":  "CM-CJN-213",
                            "name":  "CM-CJN-213 - What Was Kept Here",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-213.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-213.mp3",
                            "chapter":  "general",
                            "scene":  "item discovery",
                            "trigger":  "players discover hidden cache",
@@ -2190,7 +2190,7 @@
                        {
                            "id":  "CM-CJN-214",
                            "name":  "CM-CJN-214 - Old and Particular",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-214.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-214.mp3",
                            "chapter":  "general",
                            "scene":  "item discovery",
                            "trigger":  "artifact of significance",
@@ -2208,7 +2208,7 @@
                        {
                            "id":  "CM-CJN-124",
                            "name":  "CM-CJN-124 - First Sight of the Hollow",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-124.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-124.mp3",
                            "chapter":  "general",
                            "scene":  "wickermoor entry",
                            "trigger":  "players enter Wickermoor Hollow",
@@ -2219,7 +2219,7 @@
                        {
                            "id":  "CM-CJN-125",
                            "name":  "CM-CJN-125 - They Know You\u0027re Here",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-125.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-125.mp3",
                            "chapter":  "general",
                            "scene":  "wickermoor entry",
                            "trigger":  "players arrive in Wickermoor",
@@ -2230,7 +2230,7 @@
                        {
                            "id":  "CM-CJN-126",
                            "name":  "CM-CJN-126 - What the Locals Know",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-126.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-126.mp3",
                            "chapter":  "general",
                            "scene":  "village rumors",
                            "trigger":  "players hear local rumors",
@@ -2241,7 +2241,7 @@
                        {
                            "id":  "CM-CJN-127",
                            "name":  "CM-CJN-127 - The Third Story",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-127.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-127.mp3",
                            "chapter":  "general",
                            "scene":  "village rumors",
                            "trigger":  "players gather information",
@@ -2252,7 +2252,7 @@
                        {
                            "id":  "CM-CJN-128",
                            "name":  "CM-CJN-128 - What They Do on Certain Nights",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-128.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-128.mp3",
                            "chapter":  "general",
                            "scene":  "ritual rumors",
                            "trigger":  "players learn about local rituals",
@@ -2263,7 +2263,7 @@
                        {
                            "id":  "CM-CJN-129",
                            "name":  "CM-CJN-129 - The Ceremony That Never Ended",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-129.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-129.mp3",
                            "chapter":  "general",
                            "scene":  "ritual rumors",
                            "trigger":  "players witness or hear about ritual",
@@ -2274,7 +2274,7 @@
                        {
                            "id":  "CM-CJN-130",
                            "name":  "CM-CJN-130 - Familiar Shapes",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-130.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-130.mp3",
                            "chapter":  "general",
                            "scene":  "wickermoor entry",
                            "trigger":  "players explore village",
@@ -2285,7 +2285,7 @@
                        {
                            "id":  "CM-CJN-131",
                            "name":  "CM-CJN-131 - What the Shroud Carries",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-131.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-131.mp3",
                            "chapter":  "general",
                            "scene":  "the shroud",
                            "trigger":  "players encounter or learn about the Shroud",
@@ -2296,7 +2296,7 @@
                        {
                            "id":  "CM-CJN-132",
                            "name":  "CM-CJN-132 - Inside the Shroud",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-132.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-132.mp3",
                            "chapter":  "general",
                            "scene":  "the shroud",
                            "trigger":  "entering or moving through the Shroud",
@@ -2307,7 +2307,7 @@
                        {
                            "id":  "CM-CJN-133",
                            "name":  "CM-CJN-133 - This House Holds On",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-133.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-133.mp3",
                            "chapter":  "general",
                            "scene":  "haunted house",
                            "trigger":  "entering a haunted house",
@@ -2318,7 +2318,7 @@
                        {
                            "id":  "CM-CJN-134",
                            "name":  "CM-CJN-134 - The Memory in the Walls",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-134.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-134.mp3",
                            "chapter":  "general",
                            "scene":  "haunted house",
                            "trigger":  "deeper into haunted house",
@@ -2329,7 +2329,7 @@
                        {
                            "id":  "CM-CJN-135",
                            "name":  "CM-CJN-135 - The Quiet Community",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-135.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-135.mp3",
                            "chapter":  "general",
                            "scene":  "cemetery entry",
                            "trigger":  "entering a cemetery",
