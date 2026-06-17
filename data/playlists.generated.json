@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "name":  "CM Vagrant - Bargain",
         "category":  "bargain",
@@ -1616,7 +1616,7 @@
                        {
                            "id":  "CM-CJN-001",
                            "name":  "CM-CJN-001 - Campaign Cold Open",
-                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-001.ogg",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-001.mp3",
                            "chapter":  "general",
                            "scene":  "campaign cold open",
                            "trigger":  "campaign cold open",

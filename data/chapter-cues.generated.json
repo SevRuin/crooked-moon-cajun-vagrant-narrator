@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "chapter":  "chapter 10",
         "cues":  [
@@ -45,7 +45,7 @@
                          "title":  "Campaign Cold Open",
                          "trigger":  "campaign cold open",
                          "intensity":  "medium",
-                         "audio_path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-001.ogg"
+                         "audio_path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-001.mp3"
                      },
                      {
                          "id":  "CM-CJN-002",
