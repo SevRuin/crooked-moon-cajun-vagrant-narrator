@@ -1,0 +1,2342 @@
+﻿[
+    {
+        "name":  "CM Vagrant - Bargain",
+        "category":  "bargain",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-136",
+                           "name":  "CM-CJN-136 - The Terms",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-136.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain offer",
+                           "trigger":  "dark bargain presented to player",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Listen to what it\u0027s offering. Listen real careful. Not to what you want to hear, to what it\u0027s actually saying. A Dark Bargain always sounds like salvation until you need to make the payment."
+                       },
+                       {
+                           "id":  "CM-CJN-137",
+                           "name":  "CM-CJN-137 - The Easiest Road",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-137.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain offer",
+                           "trigger":  "player considering dark bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Mais, the easiest road in Druskenvald is a Dark Bargain road. Smooth under your feet, well-lit, real comfortable, all the way to where it ends. And where it ends ain\u0027t where you wanted to go."
+                       },
+                       {
+                           "id":  "CM-CJN-138",
+                           "name":  "CM-CJN-138 - It Is Done",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-138.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain accepted",
+                           "trigger":  "player accepts dark bargain",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You made the bargain. The Hollow heard it. I heard it. Whatever made the offer, it heard it most of all. Something in you is different now. Small difference. For now."
+                       },
+                       {
+                           "id":  "CM-CJN-139",
+                           "name":  "CM-CJN-139 - What You Traded",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-139.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain accepted",
+                           "trigger":  "moments after accepting bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You gave something away tonight. Might not feel like much yet. A Dark Bargain is patient that way. It lets you forget the cost until it\u0027s time to collect."
+                       },
+                       {
+                           "id":  "CM-CJN-140",
+                           "name":  "CM-CJN-140 - The Weight of It",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-140.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain regret",
+                           "trigger":  "player regrets a dark bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Regret is just your body recognizing what your mind was too desperate to see in the moment. The bargain\u0027s made. The question now is what you do carrying that weight."
+                       },
+                       {
+                           "id":  "CM-CJN-141",
+                           "name":  "CM-CJN-141 - The Collection",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-141.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain regret",
+                           "trigger":  "player suffering consequences",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The thing about a Dark Bargain, it don\u0027t come to collect at a bad time for it. It comes at the worst time for you. That\u0027s not cruelty. That\u0027s just good accounting."
+                       },
+                       {
+                           "id":  "CM-CJN-142",
+                           "name":  "CM-CJN-142 - Unmaking a Bargain",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-142.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain removal",
+                           "trigger":  "player attempting to undo dark bargain",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You want to undo what was done. Mais, cher, a bargain ain\u0027t a thread you can just pull loose. It was woven in. Unmaking it means unmaking something of yourself along with it."
+                       },
+                       {
+                           "id":  "CM-CJN-143",
+                           "name":  "CM-CJN-143 - The Price of Freedom",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-143.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain removal",
+                           "trigger":  "ritual to remove dark bargain",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "To be free of a Dark Bargain in Druskenvald costs more than it cost to make it. Whatever it takes, it\u0027s going to take it from the thing in you that was most worth keeping."
+                       },
+                       {
+                           "id":  "CM-CJN-144",
+                           "name":  "CM-CJN-144 - The Smile in the Offer",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-144.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain offer",
+                           "trigger":  "bargain presented by entity",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Whatever\u0027s making this offer, it don\u0027t do this because it\u0027s generous. It does this because it needs something you have and can\u0027t take without permission. That need is your only leverage. Use it."
+                       },
+                       {
+                           "id":  "CM-CJN-145",
+                           "name":  "CM-CJN-145 - The Small Changes",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-145.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain consequences",
+                           "trigger":  "dark bargain manifesting effects",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "It started small. Didn\u0027t it? Little things, a sound you hear wrong, a shadow that falls wrong, a word that comes out of your mouth that you didn\u0027t mean to say. The bargain is settling in. Finding its shape in you."
+                       },
+                       {
+                           "id":  "CM-CJN-146",
+                           "name":  "CM-CJN-146 - One Moment",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-146.ogg",
+                           "chapter":  "general",
+                           "scene":  "dark bargain offer",
+                           "trigger":  "hesitation before bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You still got one moment before you answer. One moment where it ain\u0027t done and you ain\u0027t changed. Use it to think about who you were before you walked into this place. Hold onto that. Then decide."
+                       },
+                       {
+                           "id":  "CM-CJN-147",
+                           "name":  "CM-CJN-147 - What the Wicker Wants",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-147.ogg",
+                           "chapter":  "general",
+                           "scene":  "wicker sacrifice",
+                           "trigger":  "wicker sacrifice themes",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The wicker don\u0027t bind just anything. It binds what the land is hungry for, what the old soil needs to keep the harvest coming, keep the fog at bay, keep the crooked moon from falling. The wicker wants something willing. Or something that can be made willing."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Chapter",
+        "category":  "chapter",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-215",
+                           "name":  "CM-CJN-215 - The Ghostlight Express",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-215.ogg",
+                           "chapter":  "chapter 10",
+                           "scene":  "ghostlight express",
+                           "trigger":  "ghostlight express scene",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "They say the Ghostlight Express runs between the world you know and the world you\u0027re in now. Nobody bought a ticket to Druskenvald. And yet here you are, and there is the wreck, and the fog is deciding what to do with all of you."
+                       },
+                       {
+                           "id":  "CM-CJN-216",
+                           "name":  "CM-CJN-216 - Wreckage and What\u0027s Left",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-216.ogg",
+                           "chapter":  "chapter 10",
+                           "scene":  "ghostlight express",
+                           "trigger":  "exploring crash site",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A crash like this scatters things. Objects and people and purpose all end up in wrong places. In Druskenvald, scattered things attract attention. Something\u0027s already picking through what was left behind."
+                       },
+                       {
+                           "id":  "CM-CJN-217",
+                           "name":  "CM-CJN-217 - Holy Ground Gone Crooked",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-217.ogg",
+                           "chapter":  "general",
+                           "scene":  "monastery entry",
+                           "trigger":  "entering monastery or holy place",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "This was a holy place once. You can feel the bones of that holiness in the architecture, in the layout, in the way the space was designed to lift the eyes upward. But something turned it. What was looking up is looking sideways now."
+                       },
+                       {
+                           "id":  "CM-CJN-218",
+                           "name":  "CM-CJN-218 - The Wrong Prayers",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-218.ogg",
+                           "chapter":  "general",
+                           "scene":  "monastery entry",
+                           "trigger":  "inside corrupted holy place",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The prayers that were said in this room, they don\u0027t all go to the same place anymore. Some of them went sideways. Found a different listener. And that listener answered back, and the answer changed the shape of what this place is."
+                       },
+                       {
+                           "id":  "CM-CJN-219",
+                           "name":  "CM-CJN-219 - What Answered Back",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-219.ogg",
+                           "chapter":  "general",
+                           "scene":  "monastery entry",
+                           "trigger":  "holy place deeply corrupted",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Something heard the old prayers of this place and answered. Not with silence and not with peace, with presence. The presence is still here. It moved into the walls like water into wood. The holy shape of the building remains. The holy nature of it does not."
+                       },
+                       {
+                           "id":  "CM-CJN-220",
+                           "name":  "CM-CJN-220 - The Cemetery at Night",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-220.ogg",
+                           "chapter":  "general",
+                           "scene":  "cemetery entry",
+                           "trigger":  "entering cemetery at night",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Nighttime in a cemetery in Druskenvald, mais, I won\u0027t say it\u0027s foolish. I\u0027ll say the dead here are restless in a particular way, and night is the time they remember how to speak. You ready to listen to the dead?"
+                       },
+                       {
+                           "id":  "CM-CJN-221",
+                           "name":  "CM-CJN-221 - Movement in the Graves",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-221.ogg",
+                           "chapter":  "general",
+                           "scene":  "cemetery entry",
+                           "trigger":  "something moves in cemetery",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Something moved between those markers. Low and deliberate, the way things move when they don\u0027t have knees to bend or a spine to keep upright. The cemetery is active tonight. Move with purpose."
+                       },
+                       {
+                           "id":  "CM-CJN-222",
+                           "name":  "CM-CJN-222 - Down Into the Dark",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-222.ogg",
+                           "chapter":  "general",
+                           "scene":  "mine entry",
+                           "trigger":  "entering mine",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Every miner knows the rule. The dark down below is the earth\u0027s dark, older than light. You\u0027re borrowing space in it now. Move respectful. The things that live in borrowed dark take offense when guests forget themselves."
+                       },
+                       {
+                           "id":  "CM-CJN-223",
+                           "name":  "CM-CJN-223 - The Sound of the Earth",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-223.ogg",
+                           "chapter":  "general",
+                           "scene":  "mine entry",
+                           "trigger":  "deep in mine",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You can hear the earth here, groaning with its own weight, shifting, settling. But not all of those sounds are the earth. Some of them are something in the earth. Something that\u0027s been in the dark long enough to stop needing anything else."
+                       },
+                       {
+                           "id":  "CM-CJN-224",
+                           "name":  "CM-CJN-224 - The Lights Look Friendly",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-224.ogg",
+                           "chapter":  "general",
+                           "scene":  "carnival entry",
+                           "trigger":  "entering carnival or faire",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The lights of the carnival look friendly from a distance. They always do. That\u0027s the function of the lights, to look friendly from a distance so you come close enough to see what\u0027s in them. Come close then. I\u0027ll be right here."
+                       },
+                       {
+                           "id":  "CM-CJN-225",
+                           "name":  "CM-CJN-225 - Inside the Circle of Lights",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-225.ogg",
+                           "chapter":  "general",
+                           "scene":  "carnival horror",
+                           "trigger":  "inside the carnival",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Inside the lights now. The music\u0027s different in here, I mean the pitch of it, the particular note it plays. A carnival in Druskenvald is a ceremony that learned to hide itself in entertainment. The entertainment is real. So is the ceremony."
+                       },
+                       {
+                           "id":  "CM-CJN-226",
+                           "name":  "CM-CJN-226 - The Wicker Frame",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-226.ogg",
+                           "chapter":  "general",
+                           "scene":  "wicker sacrifice",
+                           "trigger":  "approaching wicker structure",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The frame is taller than it looks from a distance. And looking up at it now, mais, something in the construction, the weaving, the binding, it was made with great care. The things in Druskenvald that are terrible were made with the most care of all."
+                       },
+                       {
+                           "id":  "CM-CJN-227",
+                           "name":  "CM-CJN-227 - What the Wicker Requires",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-227.ogg",
+                           "chapter":  "general",
+                           "scene":  "wicker sacrifice",
+                           "trigger":  "wicker ritual active",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The old accounts, I\u0027ve read \u0027em all, they agree on what the wicker requires. Not a life exactly. The soul is more accurate. The animating intention. What makes a thing itself rather than just a body. The wicker wants that. It\u0027s quite specific."
+                       },
+                       {
+                           "id":  "CM-CJN-228",
+                           "name":  "CM-CJN-228 - Past the Point of Easy Return",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-228.ogg",
+                           "chapter":  "general",
+                           "scene":  "swamp entry",
+                           "trigger":  "deep in swamp",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You\u0027ve gone deep enough into the swamp that going back out is almost as long as going through. The water on both sides of this path is the same water. The things in the water don\u0027t know which direction you intend."
+                       },
+                       {
+                           "id":  "CM-CJN-229",
+                           "name":  "CM-CJN-229 - Inside the Rows",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-229.ogg",
+                           "chapter":  "general",
+                           "scene":  "cornfield entry",
+                           "trigger":  "inside cornfield",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The rows go on further than the field should allow. You been walking through this corn longer than the field should go. The corn is real, feel it, it\u0027s real. But the edges of the field have moved since you came in."
+                       },
+                       {
+                           "id":  "CM-CJN-230",
+                           "name":  "CM-CJN-230 - The Shape Between the Stalks",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-230.ogg",
+                           "chapter":  "general",
+                           "scene":  "cornfield",
+                           "trigger":  "something in the cornfield",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "There\u0027s a shape between the stalks that ain\u0027t moving when the stalks move. That means it ain\u0027t just corn. Or it was corn once and it decided to be something else. Don\u0027t run. If you run, it runs."
+                       },
+                       {
+                           "id":  "CM-CJN-231",
+                           "name":  "CM-CJN-231 - The Shroud Has a Memory",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-231.ogg",
+                           "chapter":  "general",
+                           "scene":  "the shroud",
+                           "trigger":  "players moving through shroud",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The Shroud remembers every person who\u0027s moved through it. You can feel \u0027em, other presences brushing past in the white. Some of them have been in here a real long time. Some of \u0027em don\u0027t remember there\u0027s an outside."
+                       },
+                       {
+                           "id":  "CM-CJN-232",
+                           "name":  "CM-CJN-232 - La Lune Penche",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-232.ogg",
+                           "chapter":  "general",
+                           "scene":  "crooked moon omen",
+                           "trigger":  "omen of the crooked moon",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "La lune is tilted tonight, more than usual, more than it should be. When the Crooked Moon tilts that particular way, the old people of this place go inside and don\u0027t come out until morning. Take that for whatever it\u0027s worth."
+                       },
+                       {
+                           "id":  "CM-CJN-233",
+                           "name":  "CM-CJN-233 - What the Moon Decides",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-233.ogg",
+                           "chapter":  "general",
+                           "scene":  "crooked moon omen",
+                           "trigger":  "moon event approaching",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The Moon don\u0027t just light the dark in Druskenvald. It decides what happens in the dark. And tonight, with that tilt, with that color, the Moon is deciding something. Whatever it decides, it decides for everyone under it."
+                       },
+                       {
+                           "id":  "CM-CJN-234",
+                           "name":  "CM-CJN-234 - Don\u0027t Look Too Long",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-234.ogg",
+                           "chapter":  "general",
+                           "scene":  "crooked moon omen",
+                           "trigger":  "players acknowledge moon",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Don\u0027t stare at the Crooked Moon too long, cher. Not from inside Druskenvald. Something looks back. Not the moon itself. Something using the moon. Using the angle of it like a window."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Combat",
+        "category":  "combat",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-040",
+                           "name":  "CM-CJN-040 - Initiative Begins",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-040.ogg",
+                           "chapter":  "general",
+                           "scene":  "initiative begins",
+                           "trigger":  "initiative begins",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "There it is. The moment teeth show, steel clears, and every promise gets tested."
+                       },
+                       {
+                           "id":  "CM-CJN-041",
+                           "name":  "CM-CJN-041 - First Blood",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-041.ogg",
+                           "chapter":  "general",
+                           "scene":  "first blood",
+                           "trigger":  "first blood",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "First blood hits the ground, and the ground knows exactly what to do with it."
+                       },
+                       {
+                           "id":  "CM-CJN-042",
+                           "name":  "CM-CJN-042 - Enemy Bloodied",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-042.ogg",
+                           "chapter":  "general",
+                           "scene":  "enemy bloodied",
+                           "trigger":  "enemy bloodied",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Now you hurt it. Careful, cher. Hurt things get honest."
+                       },
+                       {
+                           "id":  "CM-CJN-043",
+                           "name":  "CM-CJN-043 - Player Drops",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-043.ogg",
+                           "chapter":  "general",
+                           "scene":  "player drops",
+                           "trigger":  "player drops",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "One of yours falls, and the dark leans in like it been waiting polite."
+                       },
+                       {
+                           "id":  "CM-CJN-044",
+                           "name":  "CM-CJN-044 - Victory",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-044.ogg",
+                           "chapter":  "general",
+                           "scene":  "victory",
+                           "trigger":  "victory",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The thing is done. Maybe dead. Maybe only quiet. Around here, you learn the difference later."
+                       },
+                       {
+                           "id":  "CM-CJN-176",
+                           "name":  "CM-CJN-176 - It Begins",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-176.ogg",
+                           "chapter":  "general",
+                           "scene":  "combat start",
+                           "trigger":  "combat begins",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Whatever this is, it\u0027s done with waiting. And so are you. Find your footing, cher. The ground in Druskenvald is never as solid as it looks."
+                       },
+                       {
+                           "id":  "CM-CJN-177",
+                           "name":  "CM-CJN-177 - The Old Thing Wakes",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-177.ogg",
+                           "chapter":  "general",
+                           "scene":  "legendary monster arrival",
+                           "trigger":  "legendary monster enters",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Mais. I was hoping you\u0027d be gone before it woke. The thing you\u0027re looking at right now, it\u0027s been in this Hollow longer than the Hollow\u0027s had a name. It does not recognize you as a threat. Not yet."
+                       },
+                       {
+                           "id":  "CM-CJN-178",
+                           "name":  "CM-CJN-178 - Something Ancient",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-178.ogg",
+                           "chapter":  "general",
+                           "scene":  "legendary monster arrival",
+                           "trigger":  "boss fight begins",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "There are things in Druskenvald older than the bargains, older than the families, older than the fog itself. You found one. Or one found you. The difference don\u0027t matter much from where you\u0027re standing."
+                       },
+                       {
+                           "id":  "CM-CJN-179",
+                           "name":  "CM-CJN-179 - A New Face of the Same Thing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-179.ogg",
+                           "chapter":  "general",
+                           "scene":  "boss fight phase change",
+                           "trigger":  "boss changes phase",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "You hurt it. Good. That means it\u0027s showing you something it keeps hidden, a deeper layer of what it is. What you\u0027re seeing now, this second shape, this is what it actually looks like when it stops being careful."
+                       },
+                       {
+                           "id":  "CM-CJN-180",
+                           "name":  "CM-CJN-180 - The Mask Comes Off",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-180.ogg",
+                           "chapter":  "general",
+                           "scene":  "boss fight phase change",
+                           "trigger":  "second phase reveal",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The first form was the form it wore for dealing with ordinary problems. You\u0027re past ordinary now. What it\u0027s showing you is what it keeps underneath. The thing beneath all its patience."
+                       },
+                       {
+                           "id":  "CM-CJN-181",
+                           "name":  "CM-CJN-181 - Still Standing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-181.ogg",
+                           "chapter":  "general",
+                           "scene":  "combat ongoing",
+                           "trigger":  "difficult combat moment",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You\u0027re still here. That means something. Not always something comfortable, but you\u0027re still here and the alternatives are behind you. Keep going."
+                       },
+                       {
+                           "id":  "CM-CJN-182",
+                           "name":  "CM-CJN-182 - The Carnival\u0027s Invitation",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-182.ogg",
+                           "chapter":  "general",
+                           "scene":  "carnival horror",
+                           "trigger":  "carnival or fool horror encounter",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "A carnival in Druskenvald ain\u0027t a celebration. It\u0027s a ceremony wearing a celebration\u0027s costume. The lights, the sounds, the invitation to come inside and enjoy, that\u0027s the teeth hiding behind the smile."
+                       },
+                       {
+                           "id":  "CM-CJN-183",
+                           "name":  "CM-CJN-183 - The Fool\u0027s Road",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-183.ogg",
+                           "chapter":  "general",
+                           "scene":  "carnival horror",
+                           "trigger":  "carnival encounter deepens",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The Fool leads the procession because the Fool doesn\u0027t know what\u0027s coming. In this carnival, in this Hollow, the fool is whoever came in without knowing what they walked into. Welcome to the procession."
+                       },
+                       {
+                           "id":  "CM-CJN-184",
+                           "name":  "CM-CJN-184 - Winning Costs Something",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-184.ogg",
+                           "chapter":  "general",
+                           "scene":  "victory with cost",
+                           "trigger":  "win but at a price",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You won. I won\u0027t take that from you. But count the cost of it before you celebrate. In Druskenvald, victory and loss sometimes arrive holding hands, and you don\u0027t always know which one\u0027s leading."
+                       },
+                       {
+                           "id":  "CM-CJN-185",
+                           "name":  "CM-CJN-185 - The Quiet After the Loud",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-185.ogg",
+                           "chapter":  "general",
+                           "scene":  "combat end",
+                           "trigger":  "combat concludes",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The sound stops and what\u0027s left is the ordinary world, air, your own heartbeat, the smell of what just happened. That quiet after, let it land. You earned the right to feel it."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Consequence",
+        "category":  "consequence",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-090",
+                           "name":  "CM-CJN-090 - Failed Check",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-090.ogg",
+                           "chapter":  "general",
+                           "scene":  "failed check",
+                           "trigger":  "failed check",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You reach for certainty and come back with splinters."
+                       },
+                       {
+                           "id":  "CM-CJN-091",
+                           "name":  "CM-CJN-091 - Success With Cost",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-091.ogg",
+                           "chapter":  "general",
+                           "scene":  "success with cost",
+                           "trigger":  "success with cost",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You get what you wanted. Around here, that is not the same as getting away clean."
+                       },
+                       {
+                           "id":  "CM-CJN-092",
+                           "name":  "CM-CJN-092 - Bad Bargain",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-092.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad bargain",
+                           "trigger":  "bad bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The deal is struck quiet. No thunder. No flame. Just a little piece of you going where it should not."
+                       },
+                       {
+                           "id":  "CM-CJN-093",
+                           "name":  "CM-CJN-093 - Curse Deepens",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-093.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse deepens",
+                           "trigger":  "curse deepens",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Something in the curse turns over in its sleep."
+                       },
+                       {
+                           "id":  "CM-CJN-094",
+                           "name":  "CM-CJN-094 - Hope Survives",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-094.ogg",
+                           "chapter":  "general",
+                           "scene":  "hope survives",
+                           "trigger":  "hope survives",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "And still, somehow, there is a light. Small, stubborn, and rude enough to keep burning."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Curse",
+        "category":  "curse",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-166",
+                           "name":  "CM-CJN-166 - Something Settled In",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-166.ogg",
+                           "chapter":  "general",
+                           "scene":  "chaotic curse",
+                           "trigger":  "player receives chaotic curse",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A curse in Druskenvald ain\u0027t just bad luck. It\u0027s a living thing that found a home in you. It\u0027ll be polite at first. It\u0027ll learn your habits. And then, when it knows you well enough, it\u0027ll start rearranging things."
+                       },
+                       {
+                           "id":  "CM-CJN-167",
+                           "name":  "CM-CJN-167 - The First Sign",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-167.ogg",
+                           "chapter":  "general",
+                           "scene":  "chaotic curse",
+                           "trigger":  "curse manifests first time",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The first sign is always small. A wrong reflection. A word that comes out backward. A taste in your mouth that don\u0027t belong to anything you ate. The curse is introducing itself. It\u0027s settling in."
+                       },
+                       {
+                           "id":  "CM-CJN-168",
+                           "name":  "CM-CJN-168 - It\u0027s Growing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-168.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse escalation",
+                           "trigger":  "curse getting worse",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The curse is getting comfortable, cher. What was a whisper is getting louder. What was at the edges is moving toward the center. It\u0027s not punishing you. It\u0027s just becoming more of what it is."
+                       },
+                       {
+                           "id":  "CM-CJN-169",
+                           "name":  "CM-CJN-169 - Almost Fully Itself",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-169.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse escalation",
+                           "trigger":  "curse at advanced stage",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The curse has almost become its full self now. What you been seeing, that was just the beginning of its nature. What\u0027s coming is the whole of it. And the whole of it in Druskenvald is a terrible, complete thing."
+                       },
+                       {
+                           "id":  "CM-CJN-170",
+                           "name":  "CM-CJN-170 - What the Curse Wants",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-170.ogg",
+                           "chapter":  "general",
+                           "scene":  "chaotic curse",
+                           "trigger":  "curse causes strange effect",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Mais, a Chaotic Curse don\u0027t always know what it wants. It just wants. Indiscriminate and hungry and strange. The chaos is the point of it. You can\u0027t prepare for a thing that don\u0027t know its own shape."
+                       },
+                       {
+                           "id":  "CM-CJN-171",
+                           "name":  "CM-CJN-171 - Pulling It Out",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-171.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse removal",
+                           "trigger":  "players attempt to remove curse",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You want to remove a curse from Druskenvald, that means getting close to it. Closer than is comfortable. A curse can\u0027t be lifted from a distance. You got to reach into the thing that\u0027s wrong and pull."
+                       },
+                       {
+                           "id":  "CM-CJN-172",
+                           "name":  "CM-CJN-172 - The Weight Lifts",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-172.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse removal",
+                           "trigger":  "curse successfully removed",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "It\u0027s gone. Or it moved somewhere it can\u0027t reach you anymore. Either way, breathe it out. A curse lifted feels like a window opened in a room you\u0027d been in too long."
+                       },
+                       {
+                           "id":  "CM-CJN-173",
+                           "name":  "CM-CJN-173 - The World Bends With It",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-173.ogg",
+                           "chapter":  "general",
+                           "scene":  "chaotic curse",
+                           "trigger":  "curse causes environmental effect",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "A Chaotic Curse don\u0027t just affect the one who carries it. It bends the space around them. The world nearby gets strange, light falls wrong, sound arrives late, objects drift toward the center like a slow drain."
+                       },
+                       {
+                           "id":  "CM-CJN-174",
+                           "name":  "CM-CJN-174 - Where It Came From",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-174.ogg",
+                           "chapter":  "general",
+                           "scene":  "chaotic curse",
+                           "trigger":  "curse origin discovered",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Now you know where the curse came from, who spoke it, what it was meant for, what it was meant to prevent. That knowledge won\u0027t lift it. But it changes the shape of it. You know what you\u0027re carrying now."
+                       },
+                       {
+                           "id":  "CM-CJN-175",
+                           "name":  "CM-CJN-175 - The Crisis Point",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-175.ogg",
+                           "chapter":  "general",
+                           "scene":  "curse escalation",
+                           "trigger":  "curse at crisis point",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Every curse in this Hollow reaches a point where it must finish or it must be finished. You\u0027re at that point now. Whatever you\u0027re going to do about this, you do it now. The curse has stopped being patient."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Death",
+        "category":  "death",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-194",
+                           "name":  "CM-CJN-194 - The Edge of the Dark",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-194.ogg",
+                           "chapter":  "general",
+                           "scene":  "near death",
+                           "trigger":  "player near death experience",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You got close to the edge tonight. Close enough to feel the temperature change. The dark on the other side of living, it ain\u0027t cold. It\u0027s warm, actually. That\u0027s the part nobody warns you about."
+                       },
+                       {
+                           "id":  "CM-CJN-195",
+                           "name":  "CM-CJN-195 - Not Yet",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-195.ogg",
+                           "chapter":  "general",
+                           "scene":  "near death",
+                           "trigger":  "player falls unconscious in combat",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Not yet. You hear me, cher? Not yet. The Hollow ain\u0027t done with you, not today. But it wanted you to feel how close the not-yet is to the yes."
+                       },
+                       {
+                           "id":  "CM-CJN-196",
+                           "name":  "CM-CJN-196 - The Thread Goes Still",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-196.ogg",
+                           "chapter":  "general",
+                           "scene":  "player death",
+                           "trigger":  "player character dies",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The Thread went still. I felt it, like a string cut on an instrument that was still playing. There is a silence where that person was. Druskenvald will keep their name. It always keeps the names."
+                       },
+                       {
+                           "id":  "CM-CJN-197",
+                           "name":  "CM-CJN-197 - A Name in the Hollow",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-197.ogg",
+                           "chapter":  "general",
+                           "scene":  "player death",
+                           "trigger":  "death of player character",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "They carried their name into Druskenvald. The Hollow has it now. That ain\u0027t nothing. This place holds its dead different than the world outside. They leave a shape. That shape stays."
+                       },
+                       {
+                           "id":  "CM-CJN-198",
+                           "name":  "CM-CJN-198 - The Cost of the Story",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-198.ogg",
+                           "chapter":  "general",
+                           "scene":  "npc death",
+                           "trigger":  "significant NPC death",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Every story in Druskenvald has a price. That price just got paid by someone who wasn\u0027t the one who owed it. That\u0027s the cruelest kind of arithmetic this place does."
+                       },
+                       {
+                           "id":  "CM-CJN-199",
+                           "name":  "CM-CJN-199 - Alive and Knowing It",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-199.ogg",
+                           "chapter":  "general",
+                           "scene":  "near death",
+                           "trigger":  "player survives barely",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You\u0027re alive. That knowledge hits different when it almost wasn\u0027t true. Take a breath. A real one. Feel the air move through you and know that you\u0027re the one still here."
+                       },
+                       {
+                           "id":  "CM-CJN-200",
+                           "name":  "CM-CJN-200 - What They Left Behind",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-200.ogg",
+                           "chapter":  "general",
+                           "scene":  "player death",
+                           "trigger":  "aftermath of player death",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "They\u0027re gone from this place. But what they did, the choices, the steps taken, the bargains refused and the ones made, that\u0027s woven in now. The Hollow keeps the story even when it takes the storyteller."
+                       },
+                       {
+                           "id":  "CM-CJN-201",
+                           "name":  "CM-CJN-201 - Come Back to Yourself",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-201.ogg",
+                           "chapter":  "general",
+                           "scene":  "near death",
+                           "trigger":  "player recovers from near death",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Come back slow. Don\u0027t rush the returning. The body knows what it needs, just give it the moment. The Hollow will wait. It\u0027s real patient when it thinks it\u0027s already won."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Dream",
+        "category":  "dream",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-060",
+                           "name":  "CM-CJN-060 - Dream Begins",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-060.ogg",
+                           "chapter":  "general",
+                           "scene":  "dream begins",
+                           "trigger":  "dream begins",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "In your dream, you are walking barefoot through wet grass. You do not know where you are going, but your feet remember."
+                       },
+                       {
+                           "id":  "CM-CJN-061",
+                           "name":  "CM-CJN-061 - Familiar Voice",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-061.ogg",
+                           "chapter":  "general",
+                           "scene":  "familiar voice",
+                           "trigger":  "familiar voice",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Someone calls your name in a voice you love. That is the cruel part. It says it just right."
+                       },
+                       {
+                           "id":  "CM-CJN-062",
+                           "name":  "CM-CJN-062 - Mirror Dream",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-062.ogg",
+                           "chapter":  "general",
+                           "scene":  "mirror dream",
+                           "trigger":  "mirror dream",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You see yourself in dark glass, smiling before you decide to smile."
+                       },
+                       {
+                           "id":  "CM-CJN-063",
+                           "name":  "CM-CJN-063 - Waking From Nightmare",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-063.ogg",
+                           "chapter":  "general",
+                           "scene":  "waking from nightmare",
+                           "trigger":  "waking from nightmare",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You wake with your heart running ahead of you. The room is still. Your hands are not."
+                       },
+                       {
+                           "id":  "CM-CJN-064",
+                           "name":  "CM-CJN-064 - Lingering Mark",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-064.ogg",
+                           "chapter":  "general",
+                           "scene":  "lingering mark",
+                           "trigger":  "lingering mark",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The dream leaves something behind. A taste of river mud. A bruise you did not earn. A word you cannot stop knowing."
+                       },
+                       {
+                           "id":  "CM-CJN-186",
+                           "name":  "CM-CJN-186 - What Found You in Sleep",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-186.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad dream",
+                           "trigger":  "player experiences bad dream",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The dream came because something knows you better now than you\u0027d like. In sleep your defenses drop, and what\u0027s in the soil of this place takes the opportunity. What you saw in that dream ain\u0027t random."
+                       },
+                       {
+                           "id":  "CM-CJN-187",
+                           "name":  "CM-CJN-187 - The Message in the Wrong Language",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-187.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad dream",
+                           "trigger":  "disturbing dream content",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The dream was trying to tell you something. But the language it\u0027s speaking ain\u0027t one you learned. It\u0027s older, stranger, full of images where the logic runs sideways. You still caught something. Hold onto that."
+                       },
+                       {
+                           "id":  "CM-CJN-188",
+                           "name":  "CM-CJN-188 - The Night Watch",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-188.ogg",
+                           "chapter":  "general",
+                           "scene":  "camp watch",
+                           "trigger":  "players keeping watch at camp",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Your shift on watch in Druskenvald ain\u0027t just keeping your eyes open. It\u0027s keeping your mind from following the sounds too far. The sounds want to lead you somewhere. Don\u0027t follow \u0027em. Not tonight."
+                       },
+                       {
+                           "id":  "CM-CJN-189",
+                           "name":  "CM-CJN-189 - What Walks at Three",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-189.ogg",
+                           "chapter":  "general",
+                           "scene":  "camp watch",
+                           "trigger":  "watch during dangerous night",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Three in the morning, that\u0027s the hour when the Hollow is most itself. Whatever\u0027s going to happen in the dark hours, it happens then. You\u0027re awake. Pay attention. And don\u0027t wander toward the sound."
+                       },
+                       {
+                           "id":  "CM-CJN-190",
+                           "name":  "CM-CJN-190 - The Same Dream Again",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-190.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad dream",
+                           "trigger":  "recurring dream",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Same dream as last time. Same shapes, same sounds, same terrible familiar feeling. When a dream comes back in Druskenvald, it\u0027s because it ain\u0027t finished saying what it came to say."
+                       },
+                       {
+                           "id":  "CM-CJN-191",
+                           "name":  "CM-CJN-191 - A Dream That Matters",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-191.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad dream",
+                           "trigger":  "dream with prophetic content",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Some dreams are just the mind sorting through the day\u0027s noise. This wasn\u0027t that. What you saw in that dream, write it down. Don\u0027t trust memory with this one. Memory edits. What you saw was too important to be edited."
+                       },
+                       {
+                           "id":  "CM-CJN-192",
+                           "name":  "CM-CJN-192 - Something in the Tree Line",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-192.ogg",
+                           "chapter":  "general",
+                           "scene":  "camp watch",
+                           "trigger":  "something heard on watch",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You heard it. I know you heard it. Something at the edge of the camp\u0027s light, moving just slow enough to make you think it might be wind. It isn\u0027t wind. Don\u0027t go to it. Let it decide whether it\u0027s coming to you."
+                       },
+                       {
+                           "id":  "CM-CJN-193",
+                           "name":  "CM-CJN-193 - Not All the Way Back",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-193.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad dream",
+                           "trigger":  "player wakes badly from dream",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You\u0027re awake. Or most of the way awake. But the dream is still here at the edges of the room, not quite done with you. Give it a moment. Give yourself a moment. It\u0027ll release."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Ending",
+        "category":  "ending",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-100",
+                           "name":  "CM-CJN-100 - Cliffhanger",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-100.ogg",
+                           "chapter":  "general",
+                           "scene":  "cliffhanger",
+                           "trigger":  "cliffhanger",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "And that is where we leave you, cher: one foot over the line, one hand on the lantern, and the dark just beginning to say your name."
+                       },
+                       {
+                           "id":  "CM-CJN-101",
+                           "name":  "CM-CJN-101 - Quiet Ending",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-101.ogg",
+                           "chapter":  "general",
+                           "scene":  "quiet ending",
+                           "trigger":  "quiet ending",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "For tonight, the world lets you breathe. Do not mistake that for mercy. Maybe it is only saving its voice."
+                       },
+                       {
+                           "id":  "CM-CJN-102",
+                           "name":  "CM-CJN-102 - Victory Ending",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-102.ogg",
+                           "chapter":  "general",
+                           "scene":  "victory ending",
+                           "trigger":  "victory ending",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You won something tonight. Hold it close. In a place like this, victory is a warm coal in cold hands."
+                       },
+                       {
+                           "id":  "CM-CJN-103",
+                           "name":  "CM-CJN-103 - Doom Ending",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-103.ogg",
+                           "chapter":  "general",
+                           "scene":  "doom ending",
+                           "trigger":  "doom ending",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The crooked moon hangs high, pleased with itself. Below it, every shadow looks a little more like an open door."
+                       },
+                       {
+                           "id":  "CM-CJN-243",
+                           "name":  "CM-CJN-243 - The Last Fork in the Road",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-243.ogg",
+                           "chapter":  "general",
+                           "scene":  "final choice",
+                           "trigger":  "players face final choice",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Here\u0027s the last fork, cher. Every road you walked, every bargain, every thread, every loss, it all narrowed down to this one decision. Make it knowing what it cost to get here. Make it like it matters, because it does."
+                       },
+                       {
+                           "id":  "CM-CJN-244",
+                           "name":  "CM-CJN-244 - What You Choose",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-244.ogg",
+                           "chapter":  "general",
+                           "scene":  "final choice",
+                           "trigger":  "moment of final decision",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The choosing itself is the thing. Not just the outcome, the choosing. Who you are when you stand at the last fork and make the last call, that\u0027s what the Hollow adds to its memory. That\u0027s what I carry when I walk the next road."
+                       },
+                       {
+                           "id":  "CM-CJN-245",
+                           "name":  "CM-CJN-245 - After All of It",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-245.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "campaign epilogue",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "After all of it, the fog and the bargains and the crooked moon and the things in the dark, what\u0027s left is what you were when you came in and what you added to it along the way. The Hollow changed you. You might have changed the Hollow."
+                       },
+                       {
+                           "id":  "CM-CJN-246",
+                           "name":  "CM-CJN-246 - The Vagrant Says Goodbye",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-246.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "ending narration",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "My roads go on from here. They always do. But I will remember this particular stretch, this company, these choices, this crooked corner of the world. I been walking these roads a long time, mon ami. Not many stories stay with me. This one will."
+                       },
+                       {
+                           "id":  "CM-CJN-247",
+                           "name":  "CM-CJN-247 - The Price of the Ending",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-247.ogg",
+                           "chapter":  "general",
+                           "scene":  "victory with cost",
+                           "trigger":  "players win but at great cost",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You won. Hold onto that, genuinely, you won. But look at what the winning cost. Count it. The Hollow don\u0027t let a thing like this end clean. The victory is real and so is the loss and they exist together now, permanent."
+                       },
+                       {
+                           "id":  "CM-CJN-248",
+                           "name":  "CM-CJN-248 - What\u0027s Missing Now",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-248.ogg",
+                           "chapter":  "general",
+                           "scene":  "victory with cost",
+                           "trigger":  "cost of final victory",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "There\u0027s a shape in the world now where something used to be. A person, a Thread, a piece of who you were when this started. The victory filled one absence and made another. That\u0027s the lagniappe Druskenvald gives, a little something extra, and the extra is grief."
+                       },
+                       {
+                           "id":  "CM-CJN-249",
+                           "name":  "CM-CJN-249 - Druskenvald After You",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-249.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "world after campaign",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Druskenvald will go on. It always goes on, older than the stories told about it, older than the people who tell them. But it\u0027s a little different now in some small way because you came through it. The land keeps a mark of everything that passed through it."
+                       },
+                       {
+                           "id":  "CM-CJN-250",
+                           "name":  "CM-CJN-250 - What You Left in the Soil",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-250.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "players\u0027 legacy in setting",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You\u0027ll leave this place with something of it in you. And somewhere in the soil of this Hollow, something of you stays behind. A thread, a shadow, a small warm mark in the mud. That\u0027s not nothing. In Druskenvald, that\u0027s nearly everything."
+                       },
+                       {
+                           "id":  "CM-CJN-251",
+                           "name":  "CM-CJN-251 - The Willing Thing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-251.ogg",
+                           "chapter":  "general",
+                           "scene":  "final choice",
+                           "trigger":  "players accept sacrifice",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "A sacrifice made willing, that\u0027s the rarest thing in Druskenvald. The rarest and the most powerful. Whatever you\u0027re giving, you\u0027re giving it with eyes open. The Hollow recognizes that. The old soil knows the difference between what is taken and what is freely set down."
+                       },
+                       {
+                           "id":  "CM-CJN-252",
+                           "name":  "CM-CJN-252 - Fais Do-Do",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-252.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "campaign concludes",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Fais do-do, cher. Rest now. The story is sung. The fire is banked. The crooked moon set this morning in a way I ain\u0027t seen it set before, a little straighter than it rose, maybe. You did something here. Sleep on it."
+                       },
+                       {
+                           "id":  "CM-CJN-253",
+                           "name":  "CM-CJN-253 - The Road Goes Quiet",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-253.ogg",
+                           "chapter":  "general",
+                           "scene":  "epilogue",
+                           "trigger":  "final line of campaign",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "The road goes quiet behind you now. Ain\u0027t that something. In all the time I walked these roads I never heard them go quiet before. Maybe they got nothing left to say. Maybe you said it for them. Go on, now. Go on."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Fateweaving",
+        "category":  "fateweaving",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-156",
+                           "name":  "CM-CJN-156 - The Thread You Carry",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-156.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "fateweaving introduced",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Every soul that crosses into Druskenvald drags a thread behind it. Bright or dark, sometimes both. The Hollow holds the other end. And it pulls, sometimes. You\u0027ll feel it when it does."
+                       },
+                       {
+                           "id":  "CM-CJN-157",
+                           "name":  "CM-CJN-157 - Something Pulls",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-157.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "thread of fate activating",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You feel that? Right behind your chest, that pull. The Thread is tight tonight. Whatever you\u0027re bound to is close, or it\u0027s moving, or it\u0027s ready. The Thread don\u0027t pull like that for nothing."
+                       },
+                       {
+                           "id":  "CM-CJN-158",
+                           "name":  "CM-CJN-158 - Weaving the Moment",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-158.ogg",
+                           "chapter":  "general",
+                           "scene":  "fateweaving",
+                           "trigger":  "player uses fateweaving ability",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "What you just did, that ain\u0027t luck and it ain\u0027t skill alone. That\u0027s the Thread working through you. Fate being bent by somebody who knows, even a little, how to bend it. Use it careful. The Thread don\u0027t give infinite slack."
+                       },
+                       {
+                           "id":  "CM-CJN-159",
+                           "name":  "CM-CJN-159 - What the Thread Connects",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-159.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "thread of fate revealed",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Your Thread don\u0027t connect you to fate in the abstract. It connects you to something specific in this Hollow, a place, a person, a thing that\u0027s been waiting for the thread to go taut. You\u0027ll know it when you find it. The Thread will go still."
+                       },
+                       {
+                           "id":  "CM-CJN-160",
+                           "name":  "CM-CJN-160 - The Price of the Weave",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-160.ogg",
+                           "chapter":  "general",
+                           "scene":  "fateweaving",
+                           "trigger":  "fateweaving costs player something",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Fateweaving ain\u0027t free. Every adjustment to the pattern costs something from the one doing the weaving. Small costs mostly. But they add up. And in Druskenvald, everything adds up eventually."
+                       },
+                       {
+                           "id":  "CM-CJN-161",
+                           "name":  "CM-CJN-161 - The Threads Converge",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-161.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "multiple threads converging",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "All these threads, yours, theirs, the ones belonging to people you ain\u0027t met yet, they\u0027re pulling toward the same point now. That convergence, when it comes, it\u0027s going to be loud. Be ready for loud."
+                       },
+                       {
+                           "id":  "CM-CJN-162",
+                           "name":  "CM-CJN-162 - You Changed Something",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-162.ogg",
+                           "chapter":  "general",
+                           "scene":  "fateweaving",
+                           "trigger":  "player alters fate",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "What you did there, the pattern shifted. I saw it. Something that was going one way went another because of you. That\u0027s not nothing. In Druskenvald, that\u0027s everything. But everything has a ripple."
+                       },
+                       {
+                           "id":  "CM-CJN-163",
+                           "name":  "CM-CJN-163 - The Thread Goes Dark",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-163.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "thread of fate under threat",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The Thread went cold for a moment. Did you feel it? Something touched it from the other end. Something testing the tension. Whatever\u0027s on the other side of your fate just reminded you it\u0027s still there."
+                       },
+                       {
+                           "id":  "CM-CJN-164",
+                           "name":  "CM-CJN-164 - The Thread Goes Slack",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-164.ogg",
+                           "chapter":  "general",
+                           "scene":  "thread of fate",
+                           "trigger":  "thread of fate fulfilled",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "It\u0027s done, that part of it anyway. The Thread went slack, which means whatever it was pulling you toward, you reached it. Or you passed it. Or it no longer exists. Ain\u0027t always easy to know which."
+                       },
+                       {
+                           "id":  "CM-CJN-165",
+                           "name":  "CM-CJN-165 - The Heirloom Remembers",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-165.ogg",
+                           "chapter":  "general",
+                           "scene":  "fateweaving",
+                           "trigger":  "heirloom item activating",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "That object, feel the warmth in it now? It belonged to someone who stood in a place like this, facing a thing like this, and made a choice. It remembers the choice. It\u0027s trying to tell you which one."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Monster",
+        "category":  "monster",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-080",
+                           "name":  "CM-CJN-080 - Something Large",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-080.ogg",
+                           "chapter":  "general",
+                           "scene":  "something large",
+                           "trigger":  "something large",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Branches break ahead. Slow. Heavy. Whatever moves out there is not worried about being heard."
+                       },
+                       {
+                           "id":  "CM-CJN-081",
+                           "name":  "CM-CJN-081 - Something Clever",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-081.ogg",
+                           "chapter":  "general",
+                           "scene":  "something clever",
+                           "trigger":  "something clever",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You feel the trap before you see it. That is the kindness clever monsters give."
+                       },
+                       {
+                           "id":  "CM-CJN-082",
+                           "name":  "CM-CJN-082 - Something Hungry",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-082.ogg",
+                           "chapter":  "general",
+                           "scene":  "something hungry",
+                           "trigger":  "something hungry",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The sound it makes is almost a breath. Almost a prayer. Mostly appetite."
+                       },
+                       {
+                           "id":  "CM-CJN-083",
+                           "name":  "CM-CJN-083 - Something Ancient",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-083.ogg",
+                           "chapter":  "general",
+                           "scene":  "something ancient",
+                           "trigger":  "something ancient",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "This thing is old in a way stones respect."
+                       },
+                       {
+                           "id":  "CM-CJN-084",
+                           "name":  "CM-CJN-084 - Something Wearing a Face",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-084.ogg",
+                           "chapter":  "general",
+                           "scene":  "something wearing a face",
+                           "trigger":  "something wearing a face",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The face is right. The smile is right. Only the feeling behind it is wrong, wrong, wrong."
+                       },
+                       {
+                           "id":  "CM-CJN-202",
+                           "name":  "CM-CJN-202 - A Presence in the Room",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-202.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster arrival",
+                           "trigger":  "monster enters scene",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The room changed when it came in. Not dramatically, a drop in temperature, a shift in the way the shadows sit. But changed. Something is here that wasn\u0027t here, and it is very aware of you."
+                       },
+                       {
+                           "id":  "CM-CJN-203",
+                           "name":  "CM-CJN-203 - The Loup-Garou Problem",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-203.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster arrival",
+                           "trigger":  "loup-garou or shapeshifter",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "A loup-garou don\u0027t just wear the shape of a man. It wears the habits, the voice, the soft human weight of him, until it don\u0027t want to anymore. The question ain\u0027t what it is. It\u0027s who it\u0027s been."
+                       },
+                       {
+                           "id":  "CM-CJN-204",
+                           "name":  "CM-CJN-204 - The Haint on the Road",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-204.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster arrival",
+                           "trigger":  "haint encounter",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A haint walks the old road because it can\u0027t find the new one, the one that leads somewhere other than here. You can\u0027t fight a haint easy. You got to offer it what it\u0027s looking for. Or something close enough."
+                       },
+                       {
+                           "id":  "CM-CJN-205",
+                           "name":  "CM-CJN-205 - Being Followed",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-205.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster pursuit",
+                           "trigger":  "players being hunted",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You know you\u0027re being followed. The weight of that knowing, don\u0027t let it make you run. Running in Druskenvald tells whatever\u0027s behind you something important. Walk fast. Walk deliberate."
+                       },
+                       {
+                           "id":  "CM-CJN-206",
+                           "name":  "CM-CJN-206 - What the Town Didn\u0027t Say",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-206.ogg",
+                           "chapter":  "general",
+                           "scene":  "legendary monster",
+                           "trigger":  "legendary monster presence established",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The town knows about it. They just didn\u0027t mention it to you, and that\u0027s worse than not knowing. Whatever you\u0027re walking toward, the whole Hollow has already decided it\u0027s someone else\u0027s problem. You\u0027re someone else."
+                       },
+                       {
+                           "id":  "CM-CJN-207",
+                           "name":  "CM-CJN-207 - Something From the Shroud",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-207.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster arrival",
+                           "trigger":  "creature of the shroud",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "That thing came out of the Shroud, which means it\u0027s been in there long enough to change. Long enough that what it was before and what it is now, those are two different conversations."
+                       },
+                       {
+                           "id":  "CM-CJN-208",
+                           "name":  "CM-CJN-208 - It\u0027s Watching First",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-208.ogg",
+                           "chapter":  "general",
+                           "scene":  "monster arrival",
+                           "trigger":  "monster observing players",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "It ain\u0027t moving. It\u0027s watching. Cataloguing. Learning your shapes and your habits before it does anything at all. That patience, that\u0027s not instinct. That\u0027s intelligence. And it\u0027s thinking about you."
+                       },
+                       {
+                           "id":  "CM-CJN-209",
+                           "name":  "CM-CJN-209 - What the Wicker Built",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-209.ogg",
+                           "chapter":  "general",
+                           "scene":  "wicker sacrifice",
+                           "trigger":  "wicker guardian or construct",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The wicker was given a soul, not freely given, bon Dieu, not at all freely. But given. And what the wicker was given, it kept. What you\u0027re looking at right now is old grief wearing a body made of branches and intent."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Moon",
+        "category":  "moon",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-050",
+                           "name":  "CM-CJN-050 - Moon Watches",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-050.ogg",
+                           "chapter":  "general",
+                           "scene":  "moon watches",
+                           "trigger":  "moon watches",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The moon sees you. Not shines on you. Sees you."
+                       },
+                       {
+                           "id":  "CM-CJN-051",
+                           "name":  "CM-CJN-051 - Moon Whispers",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-051.ogg",
+                           "chapter":  "general",
+                           "scene":  "moon whispers",
+                           "trigger":  "moon whispers",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A whisper slides under your thoughts, soft as silk and sharp as a fishhook."
+                       },
+                       {
+                           "id":  "CM-CJN-052",
+                           "name":  "CM-CJN-052 - Moon Bargain",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-052.ogg",
+                           "chapter":  "general",
+                           "scene":  "moon bargain",
+                           "trigger":  "moon bargain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Something up there offers you a kindness. That is how you know it means harm."
+                       },
+                       {
+                           "id":  "CM-CJN-053",
+                           "name":  "CM-CJN-053 - Moon Hunger",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-053.ogg",
+                           "chapter":  "general",
+                           "scene":  "moon hunger",
+                           "trigger":  "moon hunger",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Moonlight gathers on your skin, cold and curious, like it is deciding where to bite."
+                       },
+                       {
+                           "id":  "CM-CJN-054",
+                           "name":  "CM-CJN-054 - Moon Omen",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-054.ogg",
+                           "chapter":  "general",
+                           "scene":  "moon omen",
+                           "trigger":  "moon omen",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The crooked moon tilts, and for one awful second, you feel the whole world tilt with it."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Moonfall",
+        "category":  "moonfall",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-235",
+                           "name":  "CM-CJN-235 - The Moon Is Falling",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-235.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "moonfall approaching",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "The signs are all saying the same thing now, all of them, in different languages, saying the same terrible word. Moonfall. The Crooked Moon coming down to meet what it\u0027s been watching. You are somewhere in the middle of that meeting."
+                       },
+                       {
+                           "id":  "CM-CJN-236",
+                           "name":  "CM-CJN-236 - The Weight of It Coming",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-236.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "endgame doom building",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "You can feel the weight of what\u0027s coming, can\u0027t you? Like the air got heavier. Like gravity remembered something it forgot. The Moonfall ain\u0027t a metaphor, cher. It is a literal terrible thing moving toward a literal terrible moment."
+                       },
+                       {
+                           "id":  "CM-CJN-237",
+                           "name":  "CM-CJN-237 - Everything Was Leading Here",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-237.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "endgame approaching",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Every choice. Every bargain. Every thread pulled tight or cut loose. Every death and every surviving. It was all pointing at this, at this moment, this place, this thing coming down from that crooked sky."
+                       },
+                       {
+                           "id":  "CM-CJN-238",
+                           "name":  "CM-CJN-238 - The Countdown",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-238.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "moonfall sequence",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "There is no more later. There is only now, and the thing that is coming, and what you are going to do about it. The Vagrant has been on a lot of bad roads. This is the end of this particular road. What a road it was."
+                       },
+                       {
+                           "id":  "CM-CJN-239",
+                           "name":  "CM-CJN-239 - The Last Night",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-239.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "players face endgame",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "If this is the last night, and it might be the last night, then let it be a last night that mattered. The Hollow will remember it. I will remember it. Make it worth the remembering."
+                       },
+                       {
+                           "id":  "CM-CJN-240",
+                           "name":  "CM-CJN-240 - Still Breathing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-240.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "players survive first moonfall moment",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You\u0027re still breathing. The Moonfall hasn\u0027t taken you yet. That means something. The Hollow ain\u0027t done with you, which means you ain\u0027t done with the Hollow. Use what\u0027s left."
+                       },
+                       {
+                           "id":  "CM-CJN-241",
+                           "name":  "CM-CJN-241 - The Moon at the Horizon",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-241.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "moonfall climax",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Look at the horizon. Look at that tilted light, that impossible angle. The Crooked Moon at the horizon of Druskenvald. Whatever you were going to say to each other, say it now. There might not be a later."
+                       },
+                       {
+                           "id":  "CM-CJN-242",
+                           "name":  "CM-CJN-242 - Pushing Back at the Sky",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-242.ogg",
+                           "chapter":  "general",
+                           "scene":  "moonfall",
+                           "trigger":  "players push back against moonfall",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Mais, I have never seen anybody push back at the sky before. Never. And I have been walking these roads a long time. What you\u0027re doing, it shouldn\u0027t be possible. It might not be possible. Do it anyway."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Npc",
+        "category":  "npc",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-070",
+                           "name":  "CM-CJN-070 - Helpful Local",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-070.ogg",
+                           "chapter":  "general",
+                           "scene":  "helpful local",
+                           "trigger":  "helpful local",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "This one looks at you with worry first and fear second. That means there may still be kindness left in them."
+                       },
+                       {
+                           "id":  "CM-CJN-071",
+                           "name":  "CM-CJN-071 - Secret Keeper",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-071.ogg",
+                           "chapter":  "general",
+                           "scene":  "secret keeper",
+                           "trigger":  "secret keeper",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "They smile easy, but their eyes lock every door in the room."
+                       },
+                       {
+                           "id":  "CM-CJN-072",
+                           "name":  "CM-CJN-072 - Old Witness",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-072.ogg",
+                           "chapter":  "general",
+                           "scene":  "old witness",
+                           "trigger":  "old witness",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Old folks in cursed places do not survive by being lucky. They survive by knowing when to speak and when to let fools learn."
+                       },
+                       {
+                           "id":  "CM-CJN-073",
+                           "name":  "CM-CJN-073 - Child Witness",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-073.ogg",
+                           "chapter":  "general",
+                           "scene":  "child witness",
+                           "trigger":  "child witness",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The child points without speaking. Children know the shape of truth before grown folk teach them how to hide it."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Opening",
+        "category":  "opening",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-001",
+                           "name":  "CM-CJN-001 - Campaign Cold Open",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-001.ogg",
+                           "chapter":  "general",
+                           "scene":  "campaign cold open",
+                           "trigger":  "campaign cold open",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Come close now, cher. Mind the log there. The Vagrant got a story in his throat, and it been swelling all evening. The road ahead don\u0027t care what name you brought from home. It got mud enough to swallow titles, fog enough to hide sins, and a moon so crooked it look like somebody bent it with both hands. You keep your lantern high, you keep your friends higher, and when the woods start whispering back in a voice you know... mais, you do not answer first."
+                       },
+                       {
+                           "id":  "CM-CJN-002",
+                           "name":  "CM-CJN-002 - First View of the Crooked Moon",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-002.ogg",
+                           "chapter":  "general",
+                           "scene":  "first view of the crooked moon",
+                           "trigger":  "first view of the crooked moon",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "There she is. La lune, crooked and pale, hanging over the trees like a sickle left behind after harvest. Moonlight spills over root and stone, but it don\u0027t shine clean. It stains. Every puddle catches it. Every window remembers it. And somewhere out there, something smiles without a mouth."
+                       },
+                       {
+                           "id":  "CM-CJN-003",
+                           "name":  "CM-CJN-003 - Session Start Recap",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-003.ogg",
+                           "chapter":  "general",
+                           "scene":  "session start recap",
+                           "trigger":  "session start recap",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Last time, you stepped deeper where sensible folk stop stepping. You found signs, you made choices, and the dark took notice. Now the night has had time to think on you, and I promise you this: the night is a patient thing."
+                       },
+                       {
+                           "id":  "CM-CJN-104",
+                           "name":  "CM-CJN-104 - First Step Into the Dark",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-104.ogg",
+                           "chapter":  "general",
+                           "scene":  "campaign opening",
+                           "trigger":  "campaign start",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Every road has a start, cher. This one begins where the train stopped and the fog did not. Welcome to Druskenvald. I been waiting on you."
+                       },
+                       {
+                           "id":  "CM-CJN-105",
+                           "name":  "CM-CJN-105 - The Vagrant Speaks First",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-105.ogg",
+                           "chapter":  "general",
+                           "scene":  "campaign opening",
+                           "trigger":  "campaign start",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Mais, sit down and listen close. This story ain\u0027t polite and it ain\u0027t short. But it\u0027s yours now, whether you wanted it or not."
+                       },
+                       {
+                           "id":  "CM-CJN-106",
+                           "name":  "CM-CJN-106 - What Came Before",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-106.ogg",
+                           "chapter":  "general",
+                           "scene":  "session recap",
+                           "trigger":  "session start",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Last time you made choices. Some of \u0027em were brave. Some of \u0027em, I wouldn\u0027t have made. All of \u0027em are in the soil now, and the Hollow has been thinking about what you did."
+                       },
+                       {
+                           "id":  "CM-CJN-107",
+                           "name":  "CM-CJN-107 - The Vagrant Remembers",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-107.ogg",
+                           "chapter":  "general",
+                           "scene":  "session recap",
+                           "trigger":  "session start",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The road picks back up where you left it. The Hollow don\u0027t forget where it was, and neither do I."
+                       },
+                       {
+                           "id":  "CM-CJN-108",
+                           "name":  "CM-CJN-108 - Still Standing",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-108.ogg",
+                           "chapter":  "general",
+                           "scene":  "session recap",
+                           "trigger":  "session start",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "You came back. That means something in this place. Not always something good. But something."
+                       },
+                       {
+                           "id":  "CM-CJN-109",
+                           "name":  "CM-CJN-109 - La Lune Above You",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-109.ogg",
+                           "chapter":  "general",
+                           "scene":  "campaign opening",
+                           "trigger":  "campaign start",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "La lune hung crooked in the sky the night this began. Crooked like a question nobody wanted to ask out loud. You\u0027re the answer, whether you know it or not."
+                       },
+                       {
+                           "id":  "CM-CJN-110",
+                           "name":  "CM-CJN-110 - The Vagrant\u0027s Welcome",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-110.ogg",
+                           "chapter":  "general",
+                           "scene":  "campaign opening",
+                           "trigger":  "first scene",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "I am the Vagrant. I walk the roads between what is and what was. I seen this story before, parts of it. Never quite the same ending. Not yet."
+                       },
+                       {
+                           "id":  "CM-CJN-111",
+                           "name":  "CM-CJN-111 - Nothing Was Simple",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-111.ogg",
+                           "chapter":  "general",
+                           "scene":  "session recap",
+                           "trigger":  "session start",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "I watched what you did in that last session. Wasn\u0027t simple, was it? Druskenvald don\u0027t offer simple. It offers choices that look simple and cost complicated."
+                       },
+                       {
+                           "id":  "CM-CJN-112",
+                           "name":  "CM-CJN-112 - End of the Line",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-112.ogg",
+                           "chapter":  "chapter 10",
+                           "scene":  "ghostlight express",
+                           "trigger":  "train crash aftermath",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The Ghostlight Express don\u0027t run on coal and iron alone. It runs on something older. Something that\u0027s been waiting at this station longer than the station\u0027s been standing."
+                       },
+                       {
+                           "id":  "CM-CJN-113",
+                           "name":  "CM-CJN-113 - Smoke on the Rails",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-113.ogg",
+                           "chapter":  "chapter 10",
+                           "scene":  "ghostlight express",
+                           "trigger":  "arriving in wickermoor",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "That smoke ain\u0027t just from the wreck. Something in this earth is breathing it back up, like it swallowed the train and is still deciding what to do with the taste."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Rest",
+        "category":  "rest",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-030",
+                           "name":  "CM-CJN-030 - Making Camp",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-030.ogg",
+                           "chapter":  "general",
+                           "scene":  "making camp",
+                           "trigger":  "making camp",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You make your little circle of light and call it safety. No shame in that. Every soul alive is just a candle arguing with the dark."
+                       },
+                       {
+                           "id":  "CM-CJN-031",
+                           "name":  "CM-CJN-031 - Uneasy Sleep",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-031.ogg",
+                           "chapter":  "general",
+                           "scene":  "uneasy sleep",
+                           "trigger":  "uneasy sleep",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Sleep comes thin tonight. It sits on the edge of the bedroll and watches you first."
+                       },
+                       {
+                           "id":  "CM-CJN-032",
+                           "name":  "CM-CJN-032 - Watch Shift",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-032.ogg",
+                           "chapter":  "general",
+                           "scene":  "watch shift",
+                           "trigger":  "watch shift",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Your turn to keep watch. The fire ticks low. The shadows lean close. Somewhere, leaves move without wind."
+                       },
+                       {
+                           "id":  "CM-CJN-033",
+                           "name":  "CM-CJN-033 - Dawn",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-033.ogg",
+                           "chapter":  "general",
+                           "scene":  "dawn",
+                           "trigger":  "dawn",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Dawn arrives gray and tired, like it had to fight its way here. Still, it arrives. That counts for something."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Tarot",
+        "category":  "tarot",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-148",
+                           "name":  "CM-CJN-148 - Cards on the Table",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-148.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "fated tarot reading begins",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "The cards don\u0027t lie in Druskenvald. They might be unkind. They might show you something you weren\u0027t ready to see. But they don\u0027t lie. Shuffle them if you want. The same truth comes up."
+                       },
+                       {
+                           "id":  "CM-CJN-149",
+                           "name":  "CM-CJN-149 - What the Card Says",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-149.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "card drawn for player",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Look at what came up. The card ain\u0027t just an image. It\u0027s a mirror tilted at your future. What you see in it, that\u0027s already in motion. Already turning toward you."
+                       },
+                       {
+                           "id":  "CM-CJN-150",
+                           "name":  "CM-CJN-150 - This Card in Particular",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-150.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "significant card revealed",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Mais. This card. Of all the cards in that deck, this one came up for you. I would say the deck made a mistake, but decks in Druskenvald don\u0027t make mistakes. They make uncomfortable truths."
+                       },
+                       {
+                           "id":  "CM-CJN-151",
+                           "name":  "CM-CJN-151 - The Reading Is Done",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-151.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "reading complete",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The reading is done. The cards have said what they came to say. You can put \u0027em down, put \u0027em away, but what they showed you is somewhere in your head now. It\u0027ll come back when it matters."
+                       },
+                       {
+                           "id":  "CM-CJN-152",
+                           "name":  "CM-CJN-152 - Upside Down",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-152.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "reversed card drawn",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "A reversed card in this deck ain\u0027t just a bad omen. It\u0027s an omen that\u0027s been turned around and flipped until what was already bad is looking at you from an angle you can\u0027t quite prepare for."
+                       },
+                       {
+                           "id":  "CM-CJN-153",
+                           "name":  "CM-CJN-153 - That Card",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-153.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "death card equivalent",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "Some readers won\u0027t say what this card means out loud. Me, I\u0027ll tell you straight. This ain\u0027t the end. But it is a door. And doors in Druskenvald open both ways."
+                       },
+                       {
+                           "id":  "CM-CJN-154",
+                           "name":  "CM-CJN-154 - The Card Comes Due",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-154.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "tarot card activates in play",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "You remember that card from the reading? Mais, cher, look around you right now. The card wasn\u0027t prophecy. It was instruction. And the moment is here."
+                       },
+                       {
+                           "id":  "CM-CJN-155",
+                           "name":  "CM-CJN-155 - A Kind Card",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-155.ogg",
+                           "chapter":  "general",
+                           "scene":  "tarot reading",
+                           "trigger":  "player draws fortunate card",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Well now. A kind card. The Hollow don\u0027t deal kind cards often, so when it does, hold it close. A little light goes a long way in a place that keeps the dark as carefully as this one."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Transition",
+        "category":  "transition",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-010",
+                           "name":  "CM-CJN-010 - Entering a Village",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-010.ogg",
+                           "chapter":  "general",
+                           "scene":  "entering a village",
+                           "trigger":  "entering a village",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The village waits ahead, lanterns low and curtains lower. Nobody runs to greet you. Nobody has to. In places like this, strangers are heard long before they are seen."
+                       },
+                       {
+                           "id":  "CM-CJN-011",
+                           "name":  "CM-CJN-011 - Entering the Woods",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-011.ogg",
+                           "chapter":  "general",
+                           "scene":  "entering the woods",
+                           "trigger":  "entering the woods",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The trees close behind you gentle as a hand on a shoulder. Then the path bends. Then it bends again. Soon enough, even the brave ones start counting footsteps, like numbers ever saved anybody from being lost."
+                       },
+                       {
+                           "id":  "CM-CJN-012",
+                           "name":  "CM-CJN-012 - Entering a Ruin",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-012.ogg",
+                           "chapter":  "general",
+                           "scene":  "entering a ruin",
+                           "trigger":  "entering a ruin",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Stone don\u0027t forget, cher. It just gets quiet. These walls have kept old prayers, old screams, and old bargains. Best mind which one you wake."
+                       },
+                       {
+                           "id":  "CM-CJN-013",
+                           "name":  "CM-CJN-013 - Crossing Water",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-013.ogg",
+                           "chapter":  "general",
+                           "scene":  "crossing water",
+                           "trigger":  "crossing water",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The water is black as a priest\u0027s shoe and twice as solemn. It carries moonlight on its back, but underneath? Underneath it keeps its own counsel."
+                       },
+                       {
+                           "id":  "CM-CJN-014",
+                           "name":  "CM-CJN-014 - Descending Underground",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-014.ogg",
+                           "chapter":  "general",
+                           "scene":  "descending underground",
+                           "trigger":  "descending underground",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Down you go, where roots hang like drowned fingers and the air tastes older than breath. The world above becomes a rumor. The world below opens one eye."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Travel",
+        "category":  "travel",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-020",
+                           "name":  "CM-CJN-020 - Fog Rolls In",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-020.ogg",
+                           "chapter":  "general",
+                           "scene":  "fog rolls in",
+                           "trigger":  "fog rolls in",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Fog come walking in without feet. It wraps the road, the trees, the very sound of your breathing."
+                       },
+                       {
+                           "id":  "CM-CJN-021",
+                           "name":  "CM-CJN-021 - Bad Omen",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-021.ogg",
+                           "chapter":  "general",
+                           "scene":  "bad omen",
+                           "trigger":  "bad omen",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A little omen crosses your path. Small thing, maybe. But small doors open big rooms."
+                       },
+                       {
+                           "id":  "CM-CJN-022",
+                           "name":  "CM-CJN-022 - Distant Cry",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-022.ogg",
+                           "chapter":  "general",
+                           "scene":  "distant cry",
+                           "trigger":  "distant cry",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Something cries out far away. Might be grief. Might be hunger. Might be both."
+                       },
+                       {
+                           "id":  "CM-CJN-023",
+                           "name":  "CM-CJN-023 - False Safety",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-023.ogg",
+                           "chapter":  "general",
+                           "scene":  "false safety",
+                           "trigger":  "false safety",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "For a breath, all is still. That kind of stillness is not peace, cher. That is the world holding its tongue."
+                       },
+                       {
+                           "id":  "CM-CJN-024",
+                           "name":  "CM-CJN-024 - The Road Changes",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-024.ogg",
+                           "chapter":  "general",
+                           "scene":  "the road changes",
+                           "trigger":  "the road changes",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "You look back and the road behind you seems different. Not gone. Worse than gone. Rearranged."
+                       },
+                       {
+                           "id":  "CM-CJN-114",
+                           "name":  "CM-CJN-114 - Narrow Roads",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-114.ogg",
+                           "chapter":  "general",
+                           "scene":  "road travel",
+                           "trigger":  "players moving between locations",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Road gets quiet out here, mon ami. That\u0027s the kind of quiet that listens. You keep moving and try not to give it anything worth hearing."
+                       },
+                       {
+                           "id":  "CM-CJN-115",
+                           "name":  "CM-CJN-115 - Night Walking",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-115.ogg",
+                           "chapter":  "general",
+                           "scene":  "road travel",
+                           "trigger":  "players traveling at night",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Walking this road after dark, mais, I won\u0027t say it\u0027s foolish. I\u0027ll say the things that use this road after dark are used to having it to themselves."
+                       },
+                       {
+                           "id":  "CM-CJN-116",
+                           "name":  "CM-CJN-116 - Into the Wetlands",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-116.ogg",
+                           "chapter":  "general",
+                           "scene":  "swamp entry",
+                           "trigger":  "entering swamp terrain",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The swamp don\u0027t invite you in. It allows you. There\u0027s a difference, and the difference matters more the deeper you go."
+                       },
+                       {
+                           "id":  "CM-CJN-117",
+                           "name":  "CM-CJN-117 - What Lives Below",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-117.ogg",
+                           "chapter":  "general",
+                           "scene":  "swamp entry",
+                           "trigger":  "deeper into swamp",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Everything in a swamp lives on something else dying. Roots in rot. Fish in shadow. And deeper down, things that don\u0027t have a name in any language that got written down."
+                       },
+                       {
+                           "id":  "CM-CJN-118",
+                           "name":  "CM-CJN-118 - Rows That Watch",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-118.ogg",
+                           "chapter":  "general",
+                           "scene":  "cornfield entry",
+                           "trigger":  "entering cornfield or harvest field",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Corn grows tall enough to swallow a man standing. And it stays still even when there ain\u0027t no wind. That stillness is intention. Walk down the row. Don\u0027t look left. Don\u0027t look right."
+                       },
+                       {
+                           "id":  "CM-CJN-119",
+                           "name":  "CM-CJN-119 - The Harvest Remembers",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-119.ogg",
+                           "chapter":  "general",
+                           "scene":  "cornfield entry",
+                           "trigger":  "moving through harvest field",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Whatever was put in this ground to make it grow like this, it wasn\u0027t only seeds. The harvest here has been going on a long time. You just ain\u0027t always been the one doing the harvesting."
+                       },
+                       {
+                           "id":  "CM-CJN-120",
+                           "name":  "CM-CJN-120 - The Earth Takes You In",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-120.ogg",
+                           "chapter":  "general",
+                           "scene":  "mine entry",
+                           "trigger":  "entering mine or underground",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "A mine is a mouth, cher. And the earth, she\u0027s been hungry a long time. Go slow. Let your eyes adjust. And don\u0027t tap the walls. You don\u0027t want to know what taps back."
+                       },
+                       {
+                           "id":  "CM-CJN-121",
+                           "name":  "CM-CJN-121 - No Sun Down Here",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-121.ogg",
+                           "chapter":  "general",
+                           "scene":  "mine entry",
+                           "trigger":  "deep underground",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Underground, the rules shift. Time moves different. Sound moves different. And whatever\u0027s been in the dark down here long enough, it has learned to move different too."
+                       },
+                       {
+                           "id":  "CM-CJN-122",
+                           "name":  "CM-CJN-122 - The Fork",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-122.ogg",
+                           "chapter":  "general",
+                           "scene":  "road travel",
+                           "trigger":  "players encounter fork in road",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Two roads from here, both going somewhere you ain\u0027t been. Both looking like they got opinions about you. Choose careful. Roads in Druskenvald remember who walked \u0027em."
+                       },
+                       {
+                           "id":  "CM-CJN-123",
+                           "name":  "CM-CJN-123 - The Trail Says Something",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-123.ogg",
+                           "chapter":  "general",
+                           "scene":  "road travel",
+                           "trigger":  "player tracking or following trail",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "See how the ground tells the story, who went this way, what they were carrying, how fast they were moving. The earth here talks, if you know how to ask it."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Treasure",
+        "category":  "treasure",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-210",
+                           "name":  "CM-CJN-210 - What It Cost Someone",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-210.ogg",
+                           "chapter":  "general",
+                           "scene":  "item discovery",
+                           "trigger":  "players find significant item",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "That object, somebody paid something for it. Maybe money. Maybe something else. In Druskenvald, valuable things tend to be valuable because of what was given up for them. Handle it with that in mind."
+                       },
+                       {
+                           "id":  "CM-CJN-211",
+                           "name":  "CM-CJN-211 - It Has a History",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-211.ogg",
+                           "chapter":  "general",
+                           "scene":  "heirloom discovery",
+                           "trigger":  "players find heirloom item",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "This ain\u0027t just an object, cher. It\u0027s a history shaped into a form you can hold. Every dent, every mark, every place the surface is worn smooth, those are stories. And stories in Druskenvald aren\u0027t finished just because the person who started them is."
+                       },
+                       {
+                           "id":  "CM-CJN-212",
+                           "name":  "CM-CJN-212 - A Gift With Conditions",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-212.ogg",
+                           "chapter":  "general",
+                           "scene":  "item discovery",
+                           "trigger":  "cursed or strange item found",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Pretty thing. Real pretty. But pretty things in Druskenvald usually have conditions, invisible ones, written in a language you can\u0027t read until you\u0027ve already agreed to the terms by picking it up."
+                       },
+                       {
+                           "id":  "CM-CJN-213",
+                           "name":  "CM-CJN-213 - What Was Kept Here",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-213.ogg",
+                           "chapter":  "general",
+                           "scene":  "item discovery",
+                           "trigger":  "players discover hidden cache",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Somebody hid this. Didn\u0027t just store it, hid it. Didn\u0027t want it found by the wrong person. The question you should be asking yourself right now is whether you are, in fact, the right person."
+                       },
+                       {
+                           "id":  "CM-CJN-214",
+                           "name":  "CM-CJN-214 - Old and Particular",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-214.ogg",
+                           "chapter":  "general",
+                           "scene":  "item discovery",
+                           "trigger":  "artifact of significance",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "That object is old in a way that objects in most places ain\u0027t, old with intention, old with memory, old with a specific purpose that hasn\u0027t been completed yet. It\u0027s been waiting for the right hands."
+                       }
+                   ]
+    },
+    {
+        "name":  "CM Vagrant - Village",
+        "category":  "village",
+        "description":  "Generated from voice_lines.csv. Audio paths are placeholders until recorded files are added.",
+        "sounds":  [
+                       {
+                           "id":  "CM-CJN-124",
+                           "name":  "CM-CJN-124 - First Sight of the Hollow",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-124.ogg",
+                           "chapter":  "general",
+                           "scene":  "wickermoor entry",
+                           "trigger":  "players enter Wickermoor Hollow",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Wickermoor Hollow looks like a place that used to be friendly. Used to be. The bones of the welcome are still there, the signs, the lights in windows. The warmth went somewhere else a long time ago."
+                       },
+                       {
+                           "id":  "CM-CJN-125",
+                           "name":  "CM-CJN-125 - They Know You\u0027re Here",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-125.ogg",
+                           "chapter":  "general",
+                           "scene":  "wickermoor entry",
+                           "trigger":  "players arrive in Wickermoor",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The curtain moved. Just one. But it moved before you were close enough to be seen from the window. Something in this town was expecting somebody. Might be you. Might not."
+                       },
+                       {
+                           "id":  "CM-CJN-126",
+                           "name":  "CM-CJN-126 - What the Locals Know",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-126.ogg",
+                           "chapter":  "general",
+                           "scene":  "village rumors",
+                           "trigger":  "players hear local rumors",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "Every rumor in this town has a seed of truth buried in it. Deep maybe, wrapped in years of telling and telling wrong. But the seed is there. Find it."
+                       },
+                       {
+                           "id":  "CM-CJN-127",
+                           "name":  "CM-CJN-127 - The Third Story",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-127.ogg",
+                           "chapter":  "general",
+                           "scene":  "village rumors",
+                           "trigger":  "players gather information",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "First version they tell you is for strangers. Second version is closer to what happened. Third version, mais, you got to earn the third version. And sometimes you don\u0027t want it once you have it."
+                       },
+                       {
+                           "id":  "CM-CJN-128",
+                           "name":  "CM-CJN-128 - What They Do on Certain Nights",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-128.ogg",
+                           "chapter":  "general",
+                           "scene":  "ritual rumors",
+                           "trigger":  "players learn about local rituals",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "They do something on certain nights in this Hollow. They don\u0027t call it what it is. They call it tradition, they call it a gathering, they call it remembrance. But the structure of it is older than those words."
+                       },
+                       {
+                           "id":  "CM-CJN-129",
+                           "name":  "CM-CJN-129 - The Ceremony That Never Ended",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-129.ogg",
+                           "chapter":  "general",
+                           "scene":  "ritual rumors",
+                           "trigger":  "players witness or hear about ritual",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "Some ceremonies got a beginning and a middle and an end. This one, the end kept getting pushed back. Year after year. Until the beginning and the end touched, and now it just runs. Continuous. Patient."
+                       },
+                       {
+                           "id":  "CM-CJN-130",
+                           "name":  "CM-CJN-130 - Familiar Shapes",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-130.ogg",
+                           "chapter":  "general",
+                           "scene":  "wickermoor entry",
+                           "trigger":  "players explore village",
+                           "intensity":  "low",
+                           "source_type":  "original",
+                           "text":  "The village looks like somewhere you might have grown up. That\u0027s the gris-gris of it, cher, the familiar shape laid over something underneath that ain\u0027t familiar at all."
+                       },
+                       {
+                           "id":  "CM-CJN-131",
+                           "name":  "CM-CJN-131 - What the Shroud Carries",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-131.ogg",
+                           "chapter":  "general",
+                           "scene":  "the shroud",
+                           "trigger":  "players encounter or learn about the Shroud",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "The Shroud is not weather and it is not fog. It carries things. Things that got lost in it long ago, still walking, still looking, still trying to find the way home to a home that ain\u0027t standing no more."
+                       },
+                       {
+                           "id":  "CM-CJN-132",
+                           "name":  "CM-CJN-132 - Inside the Shroud",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-132.ogg",
+                           "chapter":  "general",
+                           "scene":  "the shroud",
+                           "trigger":  "entering or moving through the Shroud",
+                           "intensity":  "extreme",
+                           "source_type":  "original",
+                           "text":  "In the Shroud, the directions you knew stop meaning what they meant. North is a suggestion. Time is a recommendation. And the shapes in the white, don\u0027t look directly at them. They notice when you look."
+                       },
+                       {
+                           "id":  "CM-CJN-133",
+                           "name":  "CM-CJN-133 - This House Holds On",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-133.ogg",
+                           "chapter":  "general",
+                           "scene":  "haunted house",
+                           "trigger":  "entering a haunted house",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "Some houses let the dead leave when they\u0027re ready. This one didn\u0027t. You can feel it in the way the air sits heavy, like too many presences competing for the same space."
+                       },
+                       {
+                           "id":  "CM-CJN-134",
+                           "name":  "CM-CJN-134 - The Memory in the Walls",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-134.ogg",
+                           "chapter":  "general",
+                           "scene":  "haunted house",
+                           "trigger":  "deeper into haunted house",
+                           "intensity":  "high",
+                           "source_type":  "original",
+                           "text":  "A house remembers everything that happened inside it. Every word said in anger, every door slammed, every prayer that went unanswered. This one\u0027s been remembering for a long time. You\u0027re walking through its memory now."
+                       },
+                       {
+                           "id":  "CM-CJN-135",
+                           "name":  "CM-CJN-135 - The Quiet Community",
+                           "path":  "modules/crooked-moon-cajun-vagrant-narrator/audio/cm-cjn-135.ogg",
+                           "chapter":  "general",
+                           "scene":  "cemetery entry",
+                           "trigger":  "entering a cemetery",
+                           "intensity":  "medium",
+                           "source_type":  "original",
+                           "text":  "The dead in this cemetery have been neighbors longer than the living ones have. They got their own order here, their own unspoken rules. You are a guest. Act like one."
+                       }
+                   ]
+    }
+]
